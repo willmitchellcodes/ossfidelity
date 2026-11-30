@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-23T22:05:48.059Z",
+ "updated": "2026-11-30T23:16:45.299Z",
  "source": "https://huggingface.co/docs/hub/api",
  "models": {
   "olmo-2-7b": {
    "license": "apache-2.0",
    "gated": false,
-   "downloads_30d": 44639,
+   "downloads_30d": 48479,
    "likes": 73,
    "last_modified": "2025-01-06T19:46:53.000Z",
    "params": 7298617344,
@@ -18,8 +18,8 @@
   "smollm3-3b": {
    "license": "apache-2.0",
    "gated": false,
-   "downloads_30d": 122536,
-   "likes": 1088,
+   "downloads_30d": 134739,
+   "likes": 1097,
    "last_modified": "2025-09-10T12:28:11.000Z",
    "params": 3075098624,
    "datasets": [],
@@ -30,8 +30,8 @@
   "granite-3-3-8b": {
    "license": "apache-2.0",
    "gated": false,
-   "downloads_30d": 97453,
-   "likes": 161,
+   "downloads_30d": 86095,
+   "likes": 162,
    "last_modified": "2025-05-12T06:39:42.000Z",
    "params": 8170864640,
    "datasets": [],
@@ -42,8 +42,8 @@
   "phi-4-mini": {
    "license": "mit",
    "gated": false,
-   "downloads_30d": 308860,
-   "likes": 894,
+   "downloads_30d": 298992,
+   "likes": 901,
    "last_modified": "2025-12-10T20:24:40.000Z",
    "params": 3836021760,
    "datasets": [],
@@ -52,8 +52,8 @@
   "qwen3-4b": {
    "license": "apache-2.0",
    "gated": false,
-   "downloads_30d": 3033534,
-   "likes": 809,
+   "downloads_30d": 2951023,
+   "likes": 811,
    "last_modified": "2025-07-26T03:46:39.000Z",
    "params": 4022468096,
    "datasets": [],
@@ -64,8 +64,8 @@
   "gpt-oss-20b": {
    "license": "apache-2.0",
    "gated": false,
-   "downloads_30d": 5464001,
-   "likes": 5343,
+   "downloads_30d": 5058523,
+   "likes": 5378,
    "last_modified": "2025-08-26T17:25:47.000Z",
    "params": 20914757184,
    "datasets": [],
@@ -74,8 +74,8 @@
   "llama-3-2-3b": {
    "license": "llama3.2",
    "gated": "manual",
-   "downloads_30d": 659130,
-   "likes": 3078,
+   "downloads_30d": 618118,
+   "likes": 3127,
    "last_modified": "2024-10-24T15:07:29.000Z",
    "params": 3212749824,
    "datasets": [],
@@ -84,8 +84,8 @@
   "gemma-3-4b": {
    "license": "gemma",
    "gated": "manual",
-   "downloads_30d": 1141877,
-   "likes": 1707,
+   "downloads_30d": 1088177,
+   "likes": 1728,
    "last_modified": "2025-03-21T20:20:53.000Z",
    "params": 4300079472,
    "datasets": [],
