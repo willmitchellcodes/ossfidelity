@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:49:11.328Z",
+ "generated_at": "2026-12-15T06:34:35.186Z",
  "weights_version": "1.1",
  "projects": [
   {
@@ -12,7 +12,7 @@
    "name": "LLVM",
    "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
    "homepage": "http://llvm.org",
-   "scored_at": "2026-11-30T22:29:07.765Z",
+   "scored_at": "2026-12-15T06:34:35.186Z",
    "mode": "full",
    "status": {
     "archived": false,
@@ -29,25 +29,26 @@
    },
    "ai": {
     "checked": 1000,
-    "disclosed": 341,
+    "disclosed": 326,
     "tools": {
-     "Claude": 88,
-     "Assisted-by tag": 244,
-     "Gemini / Jules": 1,
-     "Cursor": 8
+     "Assisted-by tag": 299,
+     "Claude": 24,
+     "OpenAI Codex": 1,
+     "GitHub Copilot": 1,
+     "Cursor": 1
     },
     "window_days": 90,
     "truncated": true,
     "agent_files": []
    },
    "context": {
-    "stars": 41662,
-    "forks": 19890,
-    "open_issues": 43263
+    "stars": 41827,
+    "forks": 20174,
+    "open_issues": 44267
    },
    "scorecard": {
     "score": 7.3,
-    "date": "2026-11-30T20:41:51Z",
+    "date": "2026-12-14T20:42:21Z",
     "url": "https://scorecard.dev/viewer/?uri=github.com/llvm/llvm-project"
    },
    "signals": {
@@ -56,36 +57,36 @@
      "detail": "Apache-2.0 WITH LLVM-exception: OSI and FSF approved (verified by hand)"
     },
     "bus_factor": {
-     "value": 89,
-     "detail": "89 people wrote half of 52,078 human commits this year"
+     "value": 90,
+     "detail": "90 people wrote half of 53,749 human commits this year"
     },
     "active_contributors": {
-     "value": 334,
-     "detail": "334+ people committed in the last 12 months"
+     "value": 335,
+     "detail": "335+ people committed in the last 12 months"
     },
     "recent_commits": {
-     "value": 16267,
-     "detail": "16,267 human commits in the last 90 days"
+     "value": 17320,
+     "detail": "17,320 human commits in the last 90 days"
     },
     "longest_gap": {
      "value": 0,
      "detail": "Commits every week this year"
     },
     "history": {
-     "value": 611590,
-     "detail": "611,590 commits in total"
+     "value": 614708,
+     "detail": "614,708 commits in total"
     },
     "age": {
-     "value": 25.484143495227773,
+     "value": 25.523396398522067,
      "detail": "First commit 2001-06-06 (25.5 years ago)"
     },
     "follow_through": {
-     "value": 0.857242129829944,
-     "detail": "65,381 closed vs 76,269 opened (issues 9,926/13,681, pull requests 55,455/62,588; bots and stale-bot closures left out)"
+     "value": 0.855710461180987,
+     "detail": "67,762 closed vs 79,188 opened (issues 10,221/14,206, pull requests 57,541/64,982; bots and stale-bot closures left out)"
     },
     "release_freshness": {
      "value": 13,
-     "detail": "Latest release llvmorg-23.1.6: 2026-11-17 (13 days ago)"
+     "detail": "Latest release llvmorg-23.1.7: 2026-12-02 (13 days ago)"
     },
     "release_cadence": {
      "value": 18,
@@ -117,8 +118,8 @@
      "url": "https://www.bestpractices.dev/projects/8273"
     },
     "code_review": {
-     "value": 0.8666666666666667,
-     "detail": "26 of the last 30 human changes on main were approved or merged by someone else"
+     "value": 0.9333333333333333,
+     "detail": "28 of the last 30 human changes on main were approved or merged by someone else"
     },
     "backing": {
      "value": 1,
@@ -126,7 +127,7 @@
     }
    },
    "notes": [],
-   "calls": 27,
+   "calls": 26,
    "category": "coding",
    "blurb": "Compiler toolchain behind Clang, Rust, Swift, and more.",
    "anti_features": [],
@@ -144,20 +145,20 @@
         "id": "bus_factor",
         "label": "Bus factor",
         "weight": 25,
-        "raw": 89,
+        "raw": 90,
         "norm": 1,
         "points": 25,
-        "detail": "89 people wrote half of 52,078 human commits this year",
+        "detail": "90 people wrote half of 53,749 human commits this year",
         "share": 25
        },
        {
         "id": "active_contributors",
         "label": "Active contributors",
         "weight": 15,
-        "raw": 334,
+        "raw": 335,
         "norm": 1,
         "points": 15,
-        "detail": "334+ people committed in the last 12 months",
+        "detail": "335+ people committed in the last 12 months",
         "share": 15
        },
        {
@@ -184,7 +185,7 @@
         "id": "age",
         "label": "Age",
         "weight": 15,
-        "raw": 25.484143495227773,
+        "raw": 25.523396398522067,
         "norm": 1,
         "points": 15,
         "detail": "First commit 2001-06-06 (25.5 years ago)",
@@ -194,10 +195,10 @@
         "id": "history",
         "label": "Track record",
         "weight": 15,
-        "raw": 611590,
+        "raw": 614708,
         "norm": 1,
         "points": 15,
-        "detail": "611,590 commits in total",
+        "detail": "614,708 commits in total",
         "share": 15
        }
       ],
@@ -214,10 +215,10 @@
         "id": "recent_commits",
         "label": "Recent activity",
         "weight": 25,
-        "raw": 16267,
+        "raw": 17320,
         "norm": 1,
         "points": 25,
-        "detail": "16,267 human commits in the last 90 days",
+        "detail": "17,320 human commits in the last 90 days",
         "share": 25
        },
        {
@@ -234,11 +235,11 @@
         "id": "follow_through",
         "label": "Follow-through",
         "weight": 25,
-        "raw": 0.857242129829944,
-        "norm": 0.857242129829944,
-        "points": 21.4310532457486,
-        "detail": "65,381 closed vs 76,269 opened (issues 9,926/13,681, pull requests 55,455/62,588; bots and stale-bot closures left out)",
-        "share": 21.4310532457486
+        "raw": 0.855710461180987,
+        "norm": 0.855710461180987,
+        "points": 21.392761529524677,
+        "detail": "67,762 closed vs 79,188 opened (issues 10,221/14,206, pull requests 57,541/64,982; bots and stale-bot closures left out)",
+        "share": 21.392761529524677
        },
        {
         "id": "release_freshness",
@@ -247,7 +248,7 @@
         "raw": 13,
         "norm": 0.9756148085615793,
         "points": 9.756148085615793,
-        "detail": "Latest release llvmorg-23.1.6: 2026-11-17 (13 days ago)",
+        "detail": "Latest release llvmorg-23.1.7: 2026-12-02 (13 days ago)",
         "share": 9.756148085615793
        },
        {
@@ -276,7 +277,7 @@
      "security": {
       "id": "security",
       "label": "Visible security",
-      "score": 93,
+      "score": 95,
       "letter": "A",
       "confidence": 1,
       "parts": [
@@ -304,11 +305,11 @@
         "id": "code_review",
         "label": "Code review",
         "weight": 7.5,
-        "raw": 0.8666666666666667,
-        "norm": 0.8666666666666667,
-        "points": 6.5,
-        "detail": "26 of the last 30 human changes on main were approved or merged by someone else",
-        "share": 20
+        "raw": 0.9333333333333333,
+        "norm": 0.9333333333333333,
+        "points": 7,
+        "detail": "28 of the last 30 human changes on main were approved or merged by someone else",
+        "share": 21.53846153846154
        },
        {
         "id": "security_policy",
@@ -345,12 +346,10 @@
      }
     },
     "fidelity": {
-     "score": 96,
+     "score": 97,
      "letter": "A"
     }
-   },
-   "stale": true,
-   "error": "terminated"
+   }
   },
   {
    "id": "github.com/element-hq/element-web",
@@ -362,7 +361,7 @@
    "name": "Element (web)",
    "description": "A glossy Matrix collaboration client for the web.",
    "homepage": "https://element.io",
-   "scored_at": "2026-12-07T22:49:11.328Z",
+   "scored_at": "2026-12-15T06:34:35.186Z",
    "mode": "full",
    "status": {
     "archived": false,
@@ -378,10 +377,10 @@
     "source": "GitHub license detection"
    },
    "ai": {
-    "checked": 787,
-    "disclosed": 27,
+    "checked": 790,
+    "disclosed": 28,
     "tools": {
-     "Claude": 26,
+     "Claude": 27,
      "Assisted-by tag": 1
     },
     "window_days": 90,
@@ -391,9 +390,9 @@
     ]
    },
    "context": {
-    "stars": 13698,
-    "forks": 2864,
-    "open_issues": 3708
+    "stars": 13707,
+    "forks": 2869,
+    "open_issues": 3703
    },
    "scorecard": null,
    "signals": {
@@ -403,35 +402,35 @@
     },
     "bus_factor": {
      "value": 3,
-     "detail": "3 people wrote half of 2,656 human commits this year"
+     "detail": "3 people wrote half of 2,668 human commits this year"
     },
     "active_contributors": {
-     "value": 59,
-     "detail": "59+ people committed in the last 12 months"
+     "value": 60,
+     "detail": "60+ people committed in the last 12 months"
     },
     "recent_commits": {
-     "value": 621,
-     "detail": "621 human commits in the last 90 days"
+     "value": 637,
+     "detail": "637 human commits in the last 90 days"
     },
     "longest_gap": {
      "value": 0,
      "detail": "Commits every week this year"
     },
     "history": {
-     "value": 71244,
-     "detail": "71,244 commits in total"
+     "value": 71320,
+     "detail": "71,320 commits in total"
     },
     "age": {
-     "value": 11.496936057494867,
+     "value": 11.516985866669202,
      "detail": "First commit 2015-06-09 (11.5 years ago)"
     },
     "follow_through": {
-     "value": 0.9654459539279385,
-     "detail": "3,269 closed vs 3,386 opened (issues 1,149/1,157, pull requests 2,120/2,229; bots and stale-bot closures left out)"
+     "value": 0.9516509433962265,
+     "detail": "3,228 closed vs 3,392 opened (issues 1,087/1,153, pull requests 2,141/2,239; bots and stale-bot closures left out)"
     },
     "release_freshness": {
-     "value": 13,
-     "detail": "Latest release v1.12.36: 2026-11-24 (13 days ago)"
+     "value": 21,
+     "detail": "Latest release v1.12.36: 2026-11-24 (21 days ago)"
     },
     "release_cadence": {
      "value": 41,
@@ -463,7 +462,7 @@
     },
     "code_review": {
      "value": 1,
-     "detail": "20 of the last 20 human changes on develop were approved or merged by someone else"
+     "detail": "26 of the last 26 human changes on develop were approved or merged by someone else"
     },
     "backing": {
      "value": 0.6,
@@ -471,7 +470,7 @@
     }
    },
    "notes": [],
-   "calls": 28,
+   "calls": 26,
    "category": "communication",
    "blurb": "Matrix chat client for groups and communities.",
    "anti_features": [],
@@ -492,17 +491,17 @@
         "raw": 3,
         "norm": 0.7737056144690831,
         "points": 19.342640361727078,
-        "detail": "3 people wrote half of 2,656 human commits this year",
+        "detail": "3 people wrote half of 2,668 human commits this year",
         "share": 19.342640361727078
        },
        {
         "id": "active_contributors",
         "label": "Active contributors",
         "weight": 15,
-        "raw": 59,
+        "raw": 60,
         "norm": 1,
         "points": 15,
-        "detail": "59+ people committed in the last 12 months",
+        "detail": "60+ people committed in the last 12 months",
         "share": 15
        },
        {
@@ -529,7 +528,7 @@
         "id": "age",
         "label": "Age",
         "weight": 15,
-        "raw": 11.496936057494867,
+        "raw": 11.516985866669202,
         "norm": 1,
         "points": 15,
         "detail": "First commit 2015-06-09 (11.5 years ago)",
@@ -539,10 +538,10 @@
         "id": "history",
         "label": "Track record",
         "weight": 15,
-        "raw": 71244,
+        "raw": 71320,
         "norm": 1,
         "points": 15,
-        "detail": "71,244 commits in total",
+        "detail": "71,320 commits in total",
         "share": 15
        }
       ],
@@ -551,7 +550,7 @@
      "maintenance": {
       "id": "maintenance",
       "label": "Maintenance",
-      "score": 99,
+      "score": 98,
       "letter": "A",
       "confidence": 1,
       "parts": [
@@ -559,10 +558,10 @@
         "id": "recent_commits",
         "label": "Recent activity",
         "weight": 25,
-        "raw": 621,
+        "raw": 637,
         "norm": 1,
         "points": 25,
-        "detail": "621 human commits in the last 90 days",
+        "detail": "637 human commits in the last 90 days",
         "share": 25
        },
        {
@@ -579,21 +578,21 @@
         "id": "follow_through",
         "label": "Follow-through",
         "weight": 25,
-        "raw": 0.9654459539279385,
-        "norm": 0.9654459539279385,
-        "points": 24.136148848198463,
-        "detail": "3,269 closed vs 3,386 opened (issues 1,149/1,157, pull requests 2,120/2,229; bots and stale-bot closures left out)",
-        "share": 24.136148848198463
+        "raw": 0.9516509433962265,
+        "norm": 0.9516509433962265,
+        "points": 23.79127358490566,
+        "detail": "3,228 closed vs 3,392 opened (issues 1,087/1,153, pull requests 2,141/2,239; bots and stale-bot closures left out)",
+        "share": 23.79127358490566
        },
        {
         "id": "release_freshness",
         "label": "Release freshness",
         "weight": 10,
-        "raw": 13,
-        "norm": 0.9756148085615793,
-        "points": 9.756148085615793,
-        "detail": "Latest release v1.12.36: 2026-11-24 (13 days ago)",
-        "share": 9.756148085615793
+        "raw": 21,
+        "norm": 0.9609050283063585,
+        "points": 9.609050283063585,
+        "detail": "Latest release v1.12.36: 2026-11-24 (21 days ago)",
+        "share": 9.609050283063585
        },
        {
         "id": "release_cadence",
@@ -652,7 +651,7 @@
         "raw": 1,
         "norm": 1,
         "points": 7.5,
-        "detail": "20 of the last 20 human changes on develop were approved or merged by someone else",
+        "detail": "26 of the last 26 human changes on develop were approved or merged by someone else",
         "share": 23.076923076923077
        },
        {
@@ -705,7 +704,7 @@
    "name": "Bitwarden (apps)",
    "description": "Bitwarden client apps (web, browser extension, desktop, and cli).",
    "homepage": "https://bitwarden.com",
-   "scored_at": "2026-12-07T22:49:11.328Z",
+   "scored_at": "2026-12-15T06:34:35.186Z",
    "mode": "full",
    "status": {
     "archived": false,
@@ -722,18 +721,18 @@
    },
    "ai": {
     "checked": 1000,
-    "disclosed": 22,
+    "disclosed": 25,
     "tools": {
-     "Claude": 22
+     "Claude": 25
     },
     "window_days": 90,
     "truncated": true,
     "agent_files": []
    },
    "context": {
-    "stars": 14402,
-    "forks": 2292,
-    "open_issues": 1619
+    "stars": 14441,
+    "forks": 2324,
+    "open_issues": 1683
    },
    "scorecard": null,
    "signals": {
@@ -743,39 +742,39 @@
     },
     "bus_factor": {
      "value": 16,
-     "detail": "16 people wrote half of 3,798 human commits this year"
+     "detail": "16 people wrote half of 3,839 human commits this year"
     },
     "active_contributors": {
-     "value": 157,
-     "detail": "157+ people committed in the last 12 months"
+     "value": 159,
+     "detail": "159+ people committed in the last 12 months"
     },
     "recent_commits": {
-     "value": 1041,
-     "detail": "1,041 human commits in the last 90 days"
+     "value": 1067,
+     "detail": "1,067 human commits in the last 90 days"
     },
     "longest_gap": {
      "value": 0,
      "detail": "Commits every week this year"
     },
     "history": {
-     "value": 24142,
-     "detail": "24,142 commits in total"
+     "value": 24263,
+     "detail": "24,263 commits in total"
     },
     "age": {
-     "value": 10.997412139326185,
+     "value": 11.01746194850052,
      "detail": "First commit 2015-12-09 (11.0 years ago)"
     },
     "follow_through": {
-     "value": 0.8932235226123393,
-     "detail": "6,182 closed vs 6,921 opened (issues 1,140/1,412, pull requests 5,042/5,509; bots and stale-bot closures left out)"
+     "value": 0.8855601306261536,
+     "detail": "6,237 closed vs 7,043 opened (issues 1,138/1,425, pull requests 5,099/5,618; bots and stale-bot closures left out)"
     },
     "release_freshness": {
-     "value": 13,
-     "detail": "Latest release cli-v2026.11.1: 2026-11-24 (13 days ago)"
+     "value": 4,
+     "detail": "Latest release web-v2026.11.3: 2026-12-11 (4 days ago)"
     },
     "release_cadence": {
-     "value": 86,
-     "detail": "86 releases in the last 12 months"
+     "value": 88,
+     "detail": "88 releases in the last 12 months"
     },
     "release_integrity": {
      "value": 0,
@@ -803,7 +802,7 @@
     },
     "code_review": {
      "value": 1,
-     "detail": "23 of the last 23 human changes on main were approved or merged by someone else"
+     "detail": "22 of the last 22 human changes on main were approved or merged by someone else"
     },
     "backing": {
      "value": 0.6,
@@ -811,7 +810,7 @@
     }
    },
    "notes": [],
-   "calls": 29,
+   "calls": 27,
    "category": "everyday",
    "blurb": "Password manager with sync.",
    "anti_features": [
@@ -837,17 +836,17 @@
         "raw": 16,
         "norm": 1,
         "points": 25,
-        "detail": "16 people wrote half of 3,798 human commits this year",
+        "detail": "16 people wrote half of 3,839 human commits this year",
         "share": 25
        },
        {
         "id": "active_contributors",
         "label": "Active contributors",
         "weight": 15,
-        "raw": 157,
+        "raw": 159,
         "norm": 1,
         "points": 15,
-        "detail": "157+ people committed in the last 12 months",
+        "detail": "159+ people committed in the last 12 months",
         "share": 15
        },
        {
@@ -874,7 +873,7 @@
         "id": "age",
         "label": "Age",
         "weight": 15,
-        "raw": 10.997412139326185,
+        "raw": 11.01746194850052,
         "norm": 1,
         "points": 15,
         "detail": "First commit 2015-12-09 (11.0 years ago)",
@@ -884,10 +883,10 @@
         "id": "history",
         "label": "Track record",
         "weight": 15,
-        "raw": 24142,
+        "raw": 24263,
         "norm": 1,
         "points": 15,
-        "detail": "24,142 commits in total",
+        "detail": "24,263 commits in total",
         "share": 15
        }
       ],
@@ -904,10 +903,10 @@
         "id": "recent_commits",
         "label": "Recent activity",
         "weight": 25,
-        "raw": 1041,
+        "raw": 1067,
         "norm": 1,
         "points": 25,
-        "detail": "1,041 human commits in the last 90 days",
+        "detail": "1,067 human commits in the last 90 days",
         "share": 25
        },
        {
@@ -924,30 +923,30 @@
         "id": "follow_through",
         "label": "Follow-through",
         "weight": 25,
-        "raw": 0.8932235226123393,
-        "norm": 0.8932235226123393,
-        "points": 22.330588065308483,
-        "detail": "6,182 closed vs 6,921 opened (issues 1,140/1,412, pull requests 5,042/5,509; bots and stale-bot closures left out)",
-        "share": 22.330588065308483
+        "raw": 0.8855601306261536,
+        "norm": 0.8855601306261536,
+        "points": 22.13900326565384,
+        "detail": "6,237 closed vs 7,043 opened (issues 1,138/1,425, pull requests 5,099/5,618; bots and stale-bot closures left out)",
+        "share": 22.13900326565384
        },
        {
         "id": "release_freshness",
         "label": "Release freshness",
         "weight": 10,
-        "raw": 13,
-        "norm": 0.9756148085615793,
-        "points": 9.756148085615793,
-        "detail": "Latest release cli-v2026.11.1: 2026-11-24 (13 days ago)",
-        "share": 9.756148085615793
+        "raw": 4,
+        "norm": 0.9924326442238344,
+        "points": 9.924326442238344,
+        "detail": "Latest release web-v2026.11.3: 2026-12-11 (4 days ago)",
+        "share": 9.924326442238344
        },
        {
         "id": "release_cadence",
         "label": "Release cadence",
         "weight": 5,
-        "raw": 86,
+        "raw": 88,
         "norm": 1,
         "points": 5,
-        "detail": "86 releases in the last 12 months",
+        "detail": "88 releases in the last 12 months",
         "share": 5
        },
        {
@@ -997,7 +996,7 @@
         "raw": 1,
         "norm": 1,
         "points": 7.5,
-        "detail": "23 of the last 23 human changes on main were approved or merged by someone else",
+        "detail": "22 of the last 22 human changes on main were approved or merged by someone else",
         "share": 23.076923076923077
        },
        {
@@ -1041,16 +1040,16 @@
    }
   },
   {
-   "id": "github.com/simplex-chat/simplex-chat",
+   "id": "github.com/laurent22/joplin",
    "forge": "github",
    "host": "github.com",
-   "owner": "simplex-chat",
-   "repo": "simplex-chat",
-   "url": "https://github.com/simplex-chat/simplex-chat",
-   "name": "SimpleX Chat",
-   "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
-   "homepage": "https://simplex.chat",
-   "scored_at": "2026-12-07T22:49:11.328Z",
+   "owner": "laurent22",
+   "repo": "joplin",
+   "url": "https://github.com/laurent22/joplin",
+   "name": "Joplin",
+   "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
+   "homepage": "https://joplinapp.org",
+   "scored_at": "2026-12-15T06:34:35.186Z",
    "mode": "full",
    "status": {
     "archived": false,
@@ -1060,16 +1059,16 @@
     "deprecated": false
    },
    "license": {
-    "spdx": "AGPL-3.0",
+    "spdx": "AGPL-3.0-or-later",
     "kind": "open",
-    "label": "AGPL-3.0: OSI and FSF approved",
-    "source": "GitHub license detection"
+    "label": "AGPL-3.0-or-later: OSI and FSF approved",
+    "source": "detected from LICENSE"
    },
    "ai": {
-    "checked": 646,
-    "disclosed": 3,
+    "checked": 577,
+    "disclosed": 4,
     "tools": {
-     "Claude": 3
+     "Claude": 4
     },
     "window_days": 90,
     "truncated": false,
@@ -1078,55 +1077,59 @@
     ]
    },
    "context": {
-    "stars": 19854,
-    "forks": 1341,
-    "open_issues": 1105
+    "stars": 57615,
+    "forks": 6538,
+    "open_issues": 677
    },
-   "scorecard": null,
+   "scorecard": {
+    "score": 4.7,
+    "date": "2026-11-23",
+    "url": "https://scorecard.dev/viewer/?uri=github.com/laurent22/joplin"
+   },
    "signals": {
     "license": {
      "value": 1,
-     "detail": "AGPL-3.0: OSI and FSF approved (GitHub license detection)"
+     "detail": "AGPL-3.0-or-later: OSI and FSF approved (detected from LICENSE)"
     },
     "bus_factor": {
      "value": 2,
-     "detail": "2 people wrote half of 1,265 human commits this year"
+     "detail": "2 people wrote half of 1,766 human commits this year"
     },
     "active_contributors": {
-     "value": 68,
-     "detail": "68+ people committed in the last 12 months"
+     "value": 77,
+     "detail": "77+ people committed in the last 12 months"
     },
     "recent_commits": {
-     "value": 575,
-     "detail": "575 human commits in the last 90 days"
+     "value": 427,
+     "detail": "427 human commits in the last 90 days"
     },
     "longest_gap": {
      "value": 0,
      "detail": "Commits every week this year"
     },
     "history": {
-     "value": 7159,
-     "detail": "7,159 commits in total"
+     "value": 16380,
+     "detail": "16,380 commits in total"
     },
     "age": {
-     "value": 6.963835694983142,
-     "detail": "First commit 2019-12-21 (7.0 years ago)"
+     "value": 10.15362366548787,
+     "detail": "First commit 2016-10-19 (10.2 years ago)"
     },
     "follow_through": {
-     "value": 0.8898390342052314,
-     "detail": "1,769 closed vs 1,988 opened (issues 482/311, pull requests 1,287/1,677; bots and stale-bot closures left out)"
+     "value": 0.8606983655274889,
+     "detail": "2,317 closed vs 2,692 opened (issues 731/1,072, pull requests 1,586/1,620; bots and stale-bot closures left out)"
     },
     "release_freshness": {
-     "value": 13,
-     "detail": "Latest release v7.1.5: 2026-11-25 (13 days ago)"
+     "value": 26,
+     "detail": "Latest release v3.7.24: 2026-11-19 (26 days ago)"
     },
     "release_cadence": {
-     "value": 18,
-     "detail": "18 releases in the last 12 months"
+     "value": 13,
+     "detail": "13 releases in the last 12 months"
     },
     "release_integrity": {
-     "value": 1,
-     "detail": "Signature files attached to the latest release"
+     "value": 0.5,
+     "detail": "Checksums attached, no signatures"
     },
     "docs": {
      "value": 1,
@@ -1134,11 +1137,11 @@
     },
     "security_policy": {
      "value": 1,
-     "detail": "Security policy found in docs/"
+     "detail": "Security policy found in the repository"
     },
     "dependency_updates": {
-     "value": 0,
-     "detail": "Has dependencies but no Dependabot or Renovate config found"
+     "value": 1,
+     "detail": "Dependabot or Renovate configured"
     },
     "ci": {
      "value": 1,
@@ -1149,26 +1152,31 @@
      "detail": "No OpenSSF Best Practices badge found"
     },
     "code_review": {
-     "value": 0.9,
-     "detail": "27 of the last 30 human changes on master were approved or merged by someone else · 3 pushed straight to the branch"
+     "value": 0.6842105263157895,
+     "detail": "13 of the last 19 human changes on dev were approved or merged by someone else · 6 pushed straight to the branch"
     },
     "backing": {
-     "value": 0.6,
-     "detail": "Owned by the organization \"simplex-chat\""
+     "value": 0.3,
+     "detail": "Owned by the personal account \"laurent22\""
     }
    },
    "notes": [],
-   "calls": 25,
-   "category": "communication",
-   "blurb": "Messaging without phone numbers or user IDs.",
-   "anti_features": [],
+   "calls": 23,
+   "category": "notes",
+   "blurb": "Notes and to-dos with end-to-end encrypted sync.",
+   "anti_features": [
+    {
+     "flag": "NonFreeAdd",
+     "reason": "The apps are AGPL-3.0-or-later, but Joplin Server (packages/server) is under a non-open \"Personal Use License\" (open core)."
+    }
+   ],
    "license_changes": [],
    "computed": {
     "grades": {
      "reliability": {
       "id": "reliability",
       "label": "Reliability",
-      "score": 84,
+      "score": 80,
       "letter": "B",
       "confidence": 1,
       "parts": [
@@ -1179,28 +1187,28 @@
         "raw": 2,
         "norm": 0.6131471927654584,
         "points": 15.32867981913646,
-        "detail": "2 people wrote half of 1,265 human commits this year",
+        "detail": "2 people wrote half of 1,766 human commits this year",
         "share": 15.32867981913646
        },
        {
         "id": "active_contributors",
         "label": "Active contributors",
         "weight": 15,
-        "raw": 68,
+        "raw": 77,
         "norm": 1,
         "points": 15,
-        "detail": "68+ people committed in the last 12 months",
+        "detail": "77+ people committed in the last 12 months",
         "share": 15
        },
        {
         "id": "backing",
         "label": "Backing",
         "weight": 15,
-        "raw": 0.6,
-        "norm": 0.6,
-        "points": 9,
-        "detail": "Owned by the organization \"simplex-chat\"",
-        "share": 9
+        "raw": 0.3,
+        "norm": 0.3,
+        "points": 4.5,
+        "detail": "Owned by the personal account \"laurent22\"",
+        "share": 4.5
        },
        {
         "id": "license",
@@ -1209,27 +1217,27 @@
         "raw": 1,
         "norm": 1,
         "points": 15,
-        "detail": "AGPL-3.0: OSI and FSF approved (GitHub license detection)",
+        "detail": "AGPL-3.0-or-later: OSI and FSF approved (detected from LICENSE)",
         "share": 15
        },
        {
         "id": "age",
         "label": "Age",
         "weight": 15,
-        "raw": 6.963835694983142,
+        "raw": 10.15362366548787,
         "norm": 1,
         "points": 15,
-        "detail": "First commit 2019-12-21 (7.0 years ago)",
+        "detail": "First commit 2016-10-19 (10.2 years ago)",
         "share": 15
        },
        {
         "id": "history",
         "label": "Track record",
         "weight": 15,
-        "raw": 7159,
+        "raw": 16380,
         "norm": 1,
         "points": 15,
-        "detail": "7,159 commits in total",
+        "detail": "16,380 commits in total",
         "share": 15
        }
       ],
@@ -1238,7 +1246,7 @@
      "maintenance": {
       "id": "maintenance",
       "label": "Maintenance",
-      "score": 97,
+      "score": 96,
       "letter": "A",
       "confidence": 1,
       "parts": [
@@ -1246,10 +1254,10 @@
         "id": "recent_commits",
         "label": "Recent activity",
         "weight": 25,
-        "raw": 575,
+        "raw": 427,
         "norm": 1,
         "points": 25,
-        "detail": "575 human commits in the last 90 days",
+        "detail": "427 human commits in the last 90 days",
         "share": 25
        },
        {
@@ -1266,30 +1274,30 @@
         "id": "follow_through",
         "label": "Follow-through",
         "weight": 25,
-        "raw": 0.8898390342052314,
-        "norm": 0.8898390342052314,
-        "points": 22.245975855130784,
-        "detail": "1,769 closed vs 1,988 opened (issues 482/311, pull requests 1,287/1,677; bots and stale-bot closures left out)",
-        "share": 22.245975855130784
+        "raw": 0.8606983655274889,
+        "norm": 0.8606983655274889,
+        "points": 21.517459138187224,
+        "detail": "2,317 closed vs 2,692 opened (issues 731/1,072, pull requests 1,586/1,620; bots and stale-bot closures left out)",
+        "share": 21.517459138187224
        },
        {
         "id": "release_freshness",
         "label": "Release freshness",
         "weight": 10,
-        "raw": 13,
-        "norm": 0.9756148085615793,
-        "points": 9.756148085615793,
-        "detail": "Latest release v7.1.5: 2026-11-25 (13 days ago)",
-        "share": 9.756148085615793
+        "raw": 26,
+        "norm": 0.9518242546846472,
+        "points": 9.518242546846471,
+        "detail": "Latest release v3.7.24: 2026-11-19 (26 days ago)",
+        "share": 9.518242546846471
        },
        {
         "id": "release_cadence",
         "label": "Release cadence",
         "weight": 5,
-        "raw": 18,
+        "raw": 13,
         "norm": 1,
         "points": 5,
-        "detail": "18 releases in the last 12 months",
+        "detail": "13 releases in the last 12 months",
         "share": 5
        },
        {
@@ -1308,39 +1316,39 @@
      "security": {
       "id": "security",
       "label": "Visible security",
-      "score": 67,
-      "letter": "C",
+      "score": 73,
+      "letter": "B",
       "confidence": 1,
       "parts": [
        {
         "id": "release_integrity",
         "label": "Release integrity",
         "weight": 7.5,
-        "raw": 1,
-        "norm": 1,
-        "points": 7.5,
-        "detail": "Signature files attached to the latest release",
-        "share": 23.076923076923077
+        "raw": 0.5,
+        "norm": 0.5,
+        "points": 3.75,
+        "detail": "Checksums attached, no signatures",
+        "share": 11.538461538461538
        },
        {
         "id": "dependency_updates",
         "label": "Dependency updates",
         "weight": 7.5,
-        "raw": 0,
-        "norm": 0,
-        "points": 0,
-        "detail": "Has dependencies but no Dependabot or Renovate config found",
-        "share": 0
+        "raw": 1,
+        "norm": 1,
+        "points": 7.5,
+        "detail": "Dependabot or Renovate configured",
+        "share": 23.076923076923077
        },
        {
         "id": "code_review",
         "label": "Code review",
         "weight": 7.5,
-        "raw": 0.9,
-        "norm": 0.9,
-        "points": 6.75,
-        "detail": "27 of the last 30 human changes on master were approved or merged by someone else · 3 pushed straight to the branch",
-        "share": 20.76923076923077
+        "raw": 0.6842105263157895,
+        "norm": 0.6842105263157895,
+        "points": 5.131578947368421,
+        "detail": "13 of the last 19 human changes on dev were approved or merged by someone else · 6 pushed straight to the branch",
+        "share": 15.789473684210526
        },
        {
         "id": "security_policy",
@@ -1349,7 +1357,7 @@
         "raw": 1,
         "norm": 1,
         "points": 5,
-        "detail": "Security policy found in docs/",
+        "detail": "Security policy found in the repository",
         "share": 15.384615384615385
        },
        {
@@ -1392,7 +1400,7 @@
    "name": "KeePassXC",
    "description": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.",
    "homepage": "https://keepassxc.org/",
-   "scored_at": "2026-12-07T22:49:11.328Z",
+   "scored_at": "2026-12-15T06:34:35.186Z",
    "mode": "full",
    "status": {
     "archived": false,
@@ -1408,12 +1416,11 @@
     "source": "detected from COPYING"
    },
    "ai": {
-    "checked": 90,
-    "disclosed": 6,
+    "checked": 77,
+    "disclosed": 4,
     "tools": {
-     "Claude": 3,
-     "GitHub Copilot": 2,
-     "Agent bot account": 1
+     "Claude": 2,
+     "GitHub Copilot": 2
     },
     "window_days": 90,
     "truncated": false,
@@ -1422,9 +1429,9 @@
     ]
    },
    "context": {
-    "stars": 30454,
-    "forks": 2116,
-    "open_issues": 1051
+    "stars": 30608,
+    "forks": 2144,
+    "open_issues": 1074
    },
    "scorecard": {
     "score": 7.7,
@@ -1445,8 +1452,8 @@
      "detail": "16+ people committed in the last 12 months"
     },
     "recent_commits": {
-     "value": 79,
-     "detail": "79 human commits in the last 90 days"
+     "value": 69,
+     "detail": "69 human commits in the last 90 days"
     },
     "longest_gap": {
      "value": 28,
@@ -1457,16 +1464,16 @@
      "detail": "5,079 commits in total"
     },
     "age": {
-     "value": 16.33511760488757,
-     "detail": "First commit 2010-08-07 (16.3 years ago)"
+     "value": 16.355167414061906,
+     "detail": "First commit 2010-08-07 (16.4 years ago)"
     },
     "follow_through": {
-     "value": 0.7704918032786885,
-     "detail": "987 closed vs 1,281 opened (issues 762/871, pull requests 225/410; bots and stale-bot closures left out)"
+     "value": 0.7642967542503863,
+     "detail": "989 closed vs 1,294 opened (issues 762/872, pull requests 227/422; bots and stale-bot closures left out)"
     },
     "release_freshness": {
-     "value": 47,
-     "detail": "Latest release 2.8.0: 2026-10-21 (47 days ago)"
+     "value": 54,
+     "detail": "Latest release 2.8.0: 2026-10-21 (54 days ago)"
     },
     "release_cadence": {
      "value": 2,
@@ -1507,7 +1514,7 @@
     }
    },
    "notes": [],
-   "calls": 19,
+   "calls": 17,
    "category": "everyday",
    "blurb": "Password manager that keeps your vault on your device.",
    "anti_features": [],
@@ -1565,10 +1572,10 @@
         "id": "age",
         "label": "Age",
         "weight": 15,
-        "raw": 16.33511760488757,
+        "raw": 16.355167414061906,
         "norm": 1,
         "points": 15,
-        "detail": "First commit 2010-08-07 (16.3 years ago)",
+        "detail": "First commit 2010-08-07 (16.4 years ago)",
         "share": 15
        },
        {
@@ -1595,10 +1602,10 @@
         "id": "recent_commits",
         "label": "Recent activity",
         "weight": 25,
-        "raw": 79,
+        "raw": 69,
         "norm": 1,
         "points": 25,
-        "detail": "79 human commits in the last 90 days",
+        "detail": "69 human commits in the last 90 days",
         "share": 25
        },
        {
@@ -1615,21 +1622,21 @@
         "id": "follow_through",
         "label": "Follow-through",
         "weight": 25,
-        "raw": 0.7704918032786885,
-        "norm": 0.7704918032786885,
-        "points": 19.262295081967213,
-        "detail": "987 closed vs 1,281 opened (issues 762/871, pull requests 225/410; bots and stale-bot closures left out)",
-        "share": 19.262295081967213
+        "raw": 0.7642967542503863,
+        "norm": 0.7642967542503863,
+        "points": 19.10741885625966,
+        "detail": "989 closed vs 1,294 opened (issues 762/872, pull requests 227/422; bots and stale-bot closures left out)",
+        "share": 19.10741885625966
        },
        {
         "id": "release_freshness",
         "label": "Release freshness",
         "weight": 10,
-        "raw": 47,
-        "norm": 0.9146127123904295,
-        "points": 9.146127123904295,
-        "detail": "Latest release 2.8.0: 2026-10-21 (47 days ago)",
-        "share": 9.146127123904295
+        "raw": 54,
+        "norm": 0.9025350056933642,
+        "points": 9.025350056933641,
+        "detail": "Latest release 2.8.0: 2026-10-21 (54 days ago)",
+        "share": 9.025350056933641
        },
        {
         "id": "release_cadence",
@@ -1741,7 +1748,7 @@
    "name": "Audacity",
    "description": "Audio Editor                                     ",
    "homepage": "https://www.audacityteam.org/manual/getting-started/",
-   "scored_at": "2026-12-07T22:49:11.328Z",
+   "scored_at": "2026-12-15T06:34:35.186Z",
    "mode": "full",
    "status": {
     "archived": false,
@@ -1758,10 +1765,10 @@
    },
    "ai": {
     "checked": 1000,
-    "disclosed": 211,
+    "disclosed": 242,
     "tools": {
-     "Assisted-by tag": 203,
-     "Claude": 7,
+     "Assisted-by tag": 230,
+     "Claude": 11,
      "GitHub Copilot": 1
     },
     "window_days": 90,
@@ -1770,9 +1777,9 @@
     "policy": "https://github.com/audacity/audacity/blob/master/AI_POLICY.md"
    },
    "context": {
-    "stars": 19274,
-    "forks": 2773,
-    "open_issues": 1985
+    "stars": 19340,
+    "forks": 2785,
+    "open_issues": 2020
    },
    "scorecard": {
     "score": 4.8,
@@ -1786,39 +1793,39 @@
     },
     "bus_factor": {
      "value": 3,
-     "detail": "3 people wrote half of 3,447 human commits this year"
+     "detail": "3 people wrote half of 3,565 human commits this year"
     },
     "active_contributors": {
-     "value": 37,
-     "detail": "37+ people committed in the last 12 months"
+     "value": 38,
+     "detail": "38+ people committed in the last 12 months"
     },
     "recent_commits": {
-     "value": 903,
-     "detail": "903 human commits in the last 90 days"
+     "value": 989,
+     "detail": "989 human commits in the last 90 days"
     },
     "longest_gap": {
      "value": 0,
      "detail": "Commits every week this year"
     },
     "history": {
-     "value": 26295,
-     "detail": "26,295 commits in total"
+     "value": 26465,
+     "detail": "26,465 commits in total"
     },
     "age": {
-     "value": 16.8709870943291,
+     "value": 16.891036903503434,
      "detail": "First commit 2010-01-23 (16.9 years ago)"
     },
     "follow_through": {
-     "value": 0.7732067510548524,
-     "detail": "2,199 closed vs 2,844 opened (issues 1,343/1,904, pull requests 856/940; bots and stale-bot closures left out)"
+     "value": 0.7719847062912756,
+     "detail": "2,221 closed vs 2,877 opened (issues 1,358/1,915, pull requests 863/962; bots and stale-bot closures left out)"
     },
     "release_freshness": {
-     "value": 36,
-     "detail": "Latest release Audacity-4.0.2: 2026-11-02 (36 days ago)"
+     "value": 43,
+     "detail": "Latest release Audacity-4.0.2: 2026-11-02 (43 days ago)"
     },
     "release_cadence": {
-     "value": 6,
-     "detail": "6 releases in the last 12 months"
+     "value": 5,
+     "detail": "5 releases in the last 12 months"
     },
     "release_integrity": {
      "value": 0.5,
@@ -1846,7 +1853,7 @@
     },
     "code_review": {
      "value": 1,
-     "detail": "28 of the last 28 human changes on master were approved or merged by someone else"
+     "detail": "29 of the last 29 human changes on master were approved or merged by someone else"
     },
     "backing": {
      "value": 0.6,
@@ -1854,7 +1861,7 @@
     }
    },
    "notes": [],
-   "calls": 30,
+   "calls": 28,
    "category": "art",
    "blurb": "Audio recording and editing.",
    "anti_features": [],
@@ -1875,17 +1882,17 @@
         "raw": 3,
         "norm": 0.7737056144690831,
         "points": 19.342640361727078,
-        "detail": "3 people wrote half of 3,447 human commits this year",
+        "detail": "3 people wrote half of 3,565 human commits this year",
         "share": 19.342640361727078
        },
        {
         "id": "active_contributors",
         "label": "Active contributors",
         "weight": 15,
-        "raw": 37,
+        "raw": 38,
         "norm": 1,
         "points": 15,
-        "detail": "37+ people committed in the last 12 months",
+        "detail": "38+ people committed in the last 12 months",
         "share": 15
        },
        {
@@ -1912,7 +1919,7 @@
         "id": "age",
         "label": "Age",
         "weight": 15,
-        "raw": 16.8709870943291,
+        "raw": 16.891036903503434,
         "norm": 1,
         "points": 15,
         "detail": "First commit 2010-01-23 (16.9 years ago)",
@@ -1922,10 +1929,10 @@
         "id": "history",
         "label": "Track record",
         "weight": 15,
-        "raw": 26295,
+        "raw": 26465,
         "norm": 1,
         "points": 15,
-        "detail": "26,295 commits in total",
+        "detail": "26,465 commits in total",
         "share": 15
        }
       ],
@@ -1934,7 +1941,7 @@
      "maintenance": {
       "id": "maintenance",
       "label": "Maintenance",
-      "score": 94,
+      "score": 93,
       "letter": "A",
       "confidence": 1,
       "parts": [
@@ -1942,10 +1949,10 @@
         "id": "recent_commits",
         "label": "Recent activity",
         "weight": 25,
-        "raw": 903,
+        "raw": 989,
         "norm": 1,
         "points": 25,
-        "detail": "903 human commits in the last 90 days",
+        "detail": "989 human commits in the last 90 days",
         "share": 25
        },
        {
@@ -1962,31 +1969,31 @@
         "id": "follow_through",
         "label": "Follow-through",
         "weight": 25,
-        "raw": 0.7732067510548524,
-        "norm": 0.7732067510548524,
-        "points": 19.33016877637131,
-        "detail": "2,199 closed vs 2,844 opened (issues 1,343/1,904, pull requests 856/940; bots and stale-bot closures left out)",
-        "share": 19.33016877637131
+        "raw": 0.7719847062912756,
+        "norm": 0.7719847062912756,
+        "points": 19.29961765728189,
+        "detail": "2,221 closed vs 2,877 opened (issues 1,358/1,915, pull requests 863/962; bots and stale-bot closures left out)",
+        "share": 19.29961765728189
        },
        {
         "id": "release_freshness",
         "label": "Release freshness",
         "weight": 10,
-        "raw": 36,
-        "norm": 0.9339193426665793,
-        "points": 9.339193426665792,
-        "detail": "Latest release Audacity-4.0.2: 2026-11-02 (36 days ago)",
-        "share": 9.339193426665792
+        "raw": 43,
+        "norm": 0.921586686727474,
+        "points": 9.215866867274741,
+        "detail": "Latest release Audacity-4.0.2: 2026-11-02 (43 days ago)",
+        "share": 9.215866867274741
        },
        {
         "id": "release_cadence",
         "label": "Release cadence",
         "weight": 5,
-        "raw": 6,
-        "norm": 1,
-        "points": 5,
-        "detail": "6 releases in the last 12 months",
-        "share": 5
+        "raw": 5,
+        "norm": 0.9207822211616018,
+        "points": 4.603911105808009,
+        "detail": "5 releases in the last 12 months",
+        "share": 4.603911105808009
        },
        {
         "id": "docs",
@@ -2035,7 +2042,7 @@
         "raw": 1,
         "norm": 1,
         "points": 7.5,
-        "detail": "28 of the last 28 human changes on master were approved or merged by someone else",
+        "detail": "29 of the last 29 human changes on master were approved or merged by someone else",
         "share": 23.076923076923077
        },
        {
@@ -2088,7 +2095,7 @@
    "name": "Penpot",
    "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
    "homepage": "https://penpot.app",
-   "scored_at": "2026-12-07T22:49:11.328Z",
+   "scored_at": "2026-12-15T06:34:35.186Z",
    "mode": "full",
    "status": {
     "archived": false,
@@ -2105,10 +2112,8 @@
    },
    "ai": {
     "checked": 1000,
-    "disclosed": 1,
-    "tools": {
-     "Cursor": 1
-    },
+    "disclosed": 0,
+    "tools": {},
     "window_days": 90,
     "truncated": true,
     "agent_files": [
@@ -2117,9 +2122,9 @@
     "policy": "https://github.com/penpot/penpot/blob/develop/CONTRIBUTING.md"
    },
    "context": {
-    "stars": 63267,
-    "forks": 4545,
-    "open_issues": 877
+    "stars": 63485,
+    "forks": 4561,
+    "open_issues": 891
    },
    "scorecard": {
     "score": 6.1,
@@ -2133,39 +2138,39 @@
     },
     "bus_factor": {
      "value": 3,
-     "detail": "3 people wrote half of 5,574 human commits this year"
+     "detail": "3 people wrote half of 5,700 human commits this year"
     },
     "active_contributors": {
-     "value": 209,
-     "detail": "209+ people committed in the last 12 months"
+     "value": 211,
+     "detail": "211+ people committed in the last 12 months"
     },
     "recent_commits": {
-     "value": 1549,
-     "detail": "1,549 human commits in the last 90 days"
+     "value": 1547,
+     "detail": "1,547 human commits in the last 90 days"
     },
     "longest_gap": {
      "value": 0,
      "detail": "Commits every week this year"
     },
     "history": {
-     "value": 25288,
-     "detail": "25,288 commits in total"
+     "value": 25419,
+     "detail": "25,419 commits in total"
     },
     "age": {
-     "value": 11.472190576216189,
+     "value": 11.492240385390524,
      "detail": "First commit 2015-06-18 (11.5 years ago)"
     },
     "follow_through": {
-     "value": 0.9385555156306145,
-     "detail": "5,224 closed vs 5,566 opened (issues 1,923/2,151, pull requests 3,301/3,415; bots and stale-bot closures left out)"
+     "value": 0.9382062146892656,
+     "detail": "5,314 closed vs 5,664 opened (issues 1,980/2,207, pull requests 3,334/3,457; bots and stale-bot closures left out)"
     },
     "release_freshness": {
-     "value": 14,
-     "detail": "Latest release 2.19.5: 2026-11-24 (14 days ago)"
+     "value": 6,
+     "detail": "Latest release 2.20.0: 2026-12-09 (6 days ago)"
     },
     "release_cadence": {
-     "value": 36,
-     "detail": "36 releases in the last 12 months"
+     "value": 37,
+     "detail": "37 releases in the last 12 months"
     },
     "release_integrity": {
      "value": 0,
@@ -2192,8 +2197,8 @@
      "detail": "No OpenSSF Best Practices badge found"
     },
     "code_review": {
-     "value": 0.03333333333333333,
-     "detail": "1 of the last 30 human changes on develop were approved or merged by someone else · 16 pushed straight to the branch"
+     "value": 0.6333333333333333,
+     "detail": "19 of the last 30 human changes on develop were approved or merged by someone else · 10 pushed straight to the branch"
     },
     "backing": {
      "value": 0.6,
@@ -2201,7 +2206,7 @@
     }
    },
    "notes": [],
-   "calls": 28,
+   "calls": 26,
    "category": "art",
    "blurb": "Design and prototyping, an alternative to Figma.",
    "anti_features": [],
@@ -2222,17 +2227,17 @@
         "raw": 3,
         "norm": 0.7737056144690831,
         "points": 19.342640361727078,
-        "detail": "3 people wrote half of 5,574 human commits this year",
+        "detail": "3 people wrote half of 5,700 human commits this year",
         "share": 19.342640361727078
        },
        {
         "id": "active_contributors",
         "label": "Active contributors",
         "weight": 15,
-        "raw": 209,
+        "raw": 211,
         "norm": 1,
         "points": 15,
-        "detail": "209+ people committed in the last 12 months",
+        "detail": "211+ people committed in the last 12 months",
         "share": 15
        },
        {
@@ -2259,7 +2264,7 @@
         "id": "age",
         "label": "Age",
         "weight": 15,
-        "raw": 11.472190576216189,
+        "raw": 11.492240385390524,
         "norm": 1,
         "points": 15,
         "detail": "First commit 2015-06-18 (11.5 years ago)",
@@ -2269,10 +2274,10 @@
         "id": "history",
         "label": "Track record",
         "weight": 15,
-        "raw": 25288,
+        "raw": 25419,
         "norm": 1,
         "points": 15,
-        "detail": "25,288 commits in total",
+        "detail": "25,419 commits in total",
         "share": 15
        }
       ],
@@ -2289,10 +2294,10 @@
         "id": "recent_commits",
         "label": "Recent activity",
         "weight": 25,
-        "raw": 1549,
+        "raw": 1547,
         "norm": 1,
         "points": 25,
-        "detail": "1,549 human commits in the last 90 days",
+        "detail": "1,547 human commits in the last 90 days",
         "share": 25
        },
        {
@@ -2309,30 +2314,30 @@
         "id": "follow_through",
         "label": "Follow-through",
         "weight": 25,
-        "raw": 0.9385555156306145,
-        "norm": 0.9385555156306145,
-        "points": 23.46388789076536,
-        "detail": "5,224 closed vs 5,566 opened (issues 1,923/2,151, pull requests 3,301/3,415; bots and stale-bot closures left out)",
-        "share": 23.46388789076536
+        "raw": 0.9382062146892656,
+        "norm": 0.9382062146892656,
+        "points": 23.45515536723164,
+        "detail": "5,314 closed vs 5,664 opened (issues 1,980/2,207, pull requests 3,334/3,457; bots and stale-bot closures left out)",
+        "share": 23.45515536723164
        },
        {
         "id": "release_freshness",
         "label": "Release freshness",
         "weight": 10,
-        "raw": 14,
-        "norm": 0.9737638415628078,
-        "points": 9.737638415628078,
-        "detail": "Latest release 2.19.5: 2026-11-24 (14 days ago)",
-        "share": 9.737638415628078
+        "raw": 6,
+        "norm": 0.988670467824422,
+        "points": 9.88670467824422,
+        "detail": "Latest release 2.20.0: 2026-12-09 (6 days ago)",
+        "share": 9.88670467824422
        },
        {
         "id": "release_cadence",
         "label": "Release cadence",
         "weight": 5,
-        "raw": 36,
+        "raw": 37,
         "norm": 1,
         "points": 5,
-        "detail": "36 releases in the last 12 months",
+        "detail": "37 releases in the last 12 months",
         "share": 5
        },
        {
@@ -2351,8 +2356,8 @@
      "security": {
       "id": "security",
       "label": "Visible security",
-      "score": 47,
-      "letter": "D",
+      "score": 61,
+      "letter": "C",
       "confidence": 1,
       "parts": [
        {
@@ -2379,11 +2384,11 @@
         "id": "code_review",
         "label": "Code review",
         "weight": 7.5,
-        "raw": 0.03333333333333333,
-        "norm": 0.03333333333333333,
-        "points": 0.25,
-        "detail": "1 of the last 30 human changes on develop were approved or merged by someone else · 16 pushed straight to the branch",
-        "share": 0.7692307692307693
+        "raw": 0.6333333333333333,
+        "norm": 0.6333333333333333,
+        "points": 4.75,
+        "detail": "19 of the last 30 human changes on develop were approved or merged by someone else · 10 pushed straight to the branch",
+        "share": 14.615384615384615
        },
        {
         "id": "security_policy",
@@ -2420,358 +2425,7 @@
      }
     },
     "fidelity": {
-     "score": 78,
-     "letter": "B"
-    }
-   }
-  },
-  {
-   "id": "github.com/laurent22/joplin",
-   "forge": "github",
-   "host": "github.com",
-   "owner": "laurent22",
-   "repo": "joplin",
-   "url": "https://github.com/laurent22/joplin",
-   "name": "Joplin",
-   "description": "Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.",
-   "homepage": "https://joplinapp.org",
-   "scored_at": "2026-12-07T22:49:11.328Z",
-   "mode": "full",
-   "status": {
-    "archived": false,
-    "fork": false,
-    "mirror": null,
-    "moved_to": null,
-    "deprecated": false
-   },
-   "license": {
-    "spdx": "AGPL-3.0-or-later",
-    "kind": "open",
-    "label": "AGPL-3.0-or-later: OSI and FSF approved",
-    "source": "detected from LICENSE"
-   },
-   "ai": {
-    "checked": 604,
-    "disclosed": 4,
-    "tools": {
-     "Claude": 4
-    },
-    "window_days": 90,
-    "truncated": false,
-    "agent_files": [
-     "CLAUDE.md"
-    ]
-   },
-   "context": {
-    "stars": 57517,
-    "forks": 6507,
-    "open_issues": 682
-   },
-   "scorecard": {
-    "score": 4.7,
-    "date": "2026-11-23",
-    "url": "https://scorecard.dev/viewer/?uri=github.com/laurent22/joplin"
-   },
-   "signals": {
-    "license": {
-     "value": 1,
-     "detail": "AGPL-3.0-or-later: OSI and FSF approved (detected from LICENSE)"
-    },
-    "bus_factor": {
-     "value": 2,
-     "detail": "2 people wrote half of 1,766 human commits this year"
-    },
-    "active_contributors": {
-     "value": 77,
-     "detail": "77+ people committed in the last 12 months"
-    },
-    "recent_commits": {
-     "value": 442,
-     "detail": "442 human commits in the last 90 days"
-    },
-    "longest_gap": {
-     "value": 0,
-     "detail": "Commits every week this year"
-    },
-    "history": {
-     "value": 16344,
-     "detail": "16,344 commits in total"
-    },
-    "age": {
-     "value": 10.133573856313534,
-     "detail": "First commit 2016-10-19 (10.1 years ago)"
-    },
-    "follow_through": {
-     "value": 0.8680089485458613,
-     "detail": "2,328 closed vs 2,682 opened (issues 746/1,074, pull requests 1,582/1,608; bots and stale-bot closures left out)"
-    },
-    "release_freshness": {
-     "value": 18,
-     "detail": "Latest release v3.7.24: 2026-11-19 (18 days ago)"
-    },
-    "release_cadence": {
-     "value": 13,
-     "detail": "13 releases in the last 12 months"
-    },
-    "release_integrity": {
-     "value": 0.5,
-     "detail": "Checksums attached, no signatures"
-    },
-    "docs": {
-     "value": 1,
-     "detail": "README ✓ · docs site/folder ✓ · updated this year ✓"
-    },
-    "security_policy": {
-     "value": 1,
-     "detail": "Security policy found in the repository"
-    },
-    "dependency_updates": {
-     "value": 1,
-     "detail": "Dependabot or Renovate configured"
-    },
-    "ci": {
-     "value": 1,
-     "detail": "CI found: GitHub Actions"
-    },
-    "best_practices": {
-     "value": 0,
-     "detail": "No OpenSSF Best Practices badge found"
-    },
-    "code_review": {
-     "value": 0.058823529411764705,
-     "detail": "1 of the last 17 human changes on dev were approved or merged by someone else · 13 pushed straight to the branch"
-    },
-    "backing": {
-     "value": 0.3,
-     "detail": "Owned by the personal account \"laurent22\""
-    }
-   },
-   "notes": [],
-   "calls": 26,
-   "category": "notes",
-   "blurb": "Notes and to-dos with end-to-end encrypted sync.",
-   "anti_features": [
-    {
-     "flag": "NonFreeAdd",
-     "reason": "The apps are AGPL-3.0-or-later, but Joplin Server (packages/server) is under a non-open \"Personal Use License\" (open core)."
-    }
-   ],
-   "license_changes": [],
-   "computed": {
-    "grades": {
-     "reliability": {
-      "id": "reliability",
-      "label": "Reliability",
-      "score": 80,
-      "letter": "B",
-      "confidence": 1,
-      "parts": [
-       {
-        "id": "bus_factor",
-        "label": "Bus factor",
-        "weight": 25,
-        "raw": 2,
-        "norm": 0.6131471927654584,
-        "points": 15.32867981913646,
-        "detail": "2 people wrote half of 1,766 human commits this year",
-        "share": 15.32867981913646
-       },
-       {
-        "id": "active_contributors",
-        "label": "Active contributors",
-        "weight": 15,
-        "raw": 77,
-        "norm": 1,
-        "points": 15,
-        "detail": "77+ people committed in the last 12 months",
-        "share": 15
-       },
-       {
-        "id": "backing",
-        "label": "Backing",
-        "weight": 15,
-        "raw": 0.3,
-        "norm": 0.3,
-        "points": 4.5,
-        "detail": "Owned by the personal account \"laurent22\"",
-        "share": 4.5
-       },
-       {
-        "id": "license",
-        "label": "License",
-        "weight": 15,
-        "raw": 1,
-        "norm": 1,
-        "points": 15,
-        "detail": "AGPL-3.0-or-later: OSI and FSF approved (detected from LICENSE)",
-        "share": 15
-       },
-       {
-        "id": "age",
-        "label": "Age",
-        "weight": 15,
-        "raw": 10.133573856313534,
-        "norm": 1,
-        "points": 15,
-        "detail": "First commit 2016-10-19 (10.1 years ago)",
-        "share": 15
-       },
-       {
-        "id": "history",
-        "label": "Track record",
-        "weight": 15,
-        "raw": 16344,
-        "norm": 1,
-        "points": 15,
-        "detail": "16,344 commits in total",
-        "share": 15
-       }
-      ],
-      "notes": []
-     },
-     "maintenance": {
-      "id": "maintenance",
-      "label": "Maintenance",
-      "score": 96,
-      "letter": "A",
-      "confidence": 1,
-      "parts": [
-       {
-        "id": "recent_commits",
-        "label": "Recent activity",
-        "weight": 25,
-        "raw": 442,
-        "norm": 1,
-        "points": 25,
-        "detail": "442 human commits in the last 90 days",
-        "share": 25
-       },
-       {
-        "id": "longest_gap",
-        "label": "Steadiness",
-        "weight": 20,
-        "raw": 0,
-        "norm": 1,
-        "points": 20,
-        "detail": "Commits every week this year",
-        "share": 20
-       },
-       {
-        "id": "follow_through",
-        "label": "Follow-through",
-        "weight": 25,
-        "raw": 0.8680089485458613,
-        "norm": 0.8680089485458613,
-        "points": 21.700223713646533,
-        "detail": "2,328 closed vs 2,682 opened (issues 746/1,074, pull requests 1,582/1,608; bots and stale-bot closures left out)",
-        "share": 21.700223713646533
-       },
-       {
-        "id": "release_freshness",
-        "label": "Release freshness",
-        "weight": 10,
-        "raw": 18,
-        "norm": 0.9663950241317363,
-        "points": 9.663950241317362,
-        "detail": "Latest release v3.7.24: 2026-11-19 (18 days ago)",
-        "share": 9.663950241317362
-       },
-       {
-        "id": "release_cadence",
-        "label": "Release cadence",
-        "weight": 5,
-        "raw": 13,
-        "norm": 1,
-        "points": 5,
-        "detail": "13 releases in the last 12 months",
-        "share": 5
-       },
-       {
-        "id": "docs",
-        "label": "Documentation",
-        "weight": 15,
-        "raw": 1,
-        "norm": 1,
-        "points": 15,
-        "detail": "README ✓ · docs site/folder ✓ · updated this year ✓",
-        "share": 15
-       }
-      ],
-      "notes": []
-     },
-     "security": {
-      "id": "security",
-      "label": "Visible security",
-      "score": 59,
-      "letter": "C",
-      "confidence": 1,
-      "parts": [
-       {
-        "id": "release_integrity",
-        "label": "Release integrity",
-        "weight": 7.5,
-        "raw": 0.5,
-        "norm": 0.5,
-        "points": 3.75,
-        "detail": "Checksums attached, no signatures",
-        "share": 11.538461538461538
-       },
-       {
-        "id": "dependency_updates",
-        "label": "Dependency updates",
-        "weight": 7.5,
-        "raw": 1,
-        "norm": 1,
-        "points": 7.5,
-        "detail": "Dependabot or Renovate configured",
-        "share": 23.076923076923077
-       },
-       {
-        "id": "code_review",
-        "label": "Code review",
-        "weight": 7.5,
-        "raw": 0.058823529411764705,
-        "norm": 0.058823529411764705,
-        "points": 0.4411764705882353,
-        "detail": "1 of the last 17 human changes on dev were approved or merged by someone else · 13 pushed straight to the branch",
-        "share": 1.3574660633484164
-       },
-       {
-        "id": "security_policy",
-        "label": "Security policy",
-        "weight": 5,
-        "raw": 1,
-        "norm": 1,
-        "points": 5,
-        "detail": "Security policy found in the repository",
-        "share": 15.384615384615385
-       },
-       {
-        "id": "ci",
-        "label": "Automated tests",
-        "weight": 2.5,
-        "raw": 1,
-        "norm": 1,
-        "points": 2.5,
-        "detail": "CI found: GitHub Actions",
-        "share": 7.6923076923076925
-       },
-       {
-        "id": "best_practices",
-        "label": "Best-practices badge",
-        "weight": 2.5,
-        "raw": 0,
-        "norm": 0,
-        "points": 0,
-        "detail": "No OpenSSF Best Practices badge found",
-        "share": 0
-       }
-      ],
-      "notes": []
-     }
-    },
-    "fidelity": {
-     "score": 78,
+     "score": 82,
      "letter": "B"
     }
    }
@@ -2786,7 +2440,7 @@
    "name": "Jan",
    "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
    "homepage": "https://jan.ai/",
-   "scored_at": "2026-12-07T22:49:11.328Z",
+   "scored_at": "2026-12-15T06:34:35.186Z",
    "mode": "full",
    "status": {
     "archived": false,
@@ -2802,7 +2456,7 @@
     "source": "detected from LICENSE"
    },
    "ai": {
-    "checked": 924,
+    "checked": 749,
     "disclosed": 12,
     "tools": {
      "Claude": 12
@@ -2813,9 +2467,9 @@
     "policy": "https://github.com/janhq/jan/blob/main/CONTRIBUTING.md"
    },
    "context": {
-    "stars": 46502,
-    "forks": 3346,
-    "open_issues": 598
+    "stars": 46669,
+    "forks": 3355,
+    "open_issues": 621
    },
    "scorecard": null,
    "signals": {
@@ -2832,32 +2486,32 @@
      "detail": "45+ people committed in the last 12 months"
     },
     "recent_commits": {
-     "value": 686,
-     "detail": "686 human commits in the last 90 days"
+     "value": 615,
+     "detail": "615 human commits in the last 90 days"
     },
     "longest_gap": {
-     "value": 21,
-     "detail": "Longest quiet stretch: about 21 days"
+     "value": 28,
+     "detail": "Longest quiet stretch: about 28 days"
     },
     "history": {
      "value": 9595,
      "detail": "9,595 commits in total"
     },
     "age": {
-     "value": 3.309666144700484,
+     "value": 3.3297159538748193,
      "detail": "First commit 2023-08-17 (3.3 years ago)"
     },
     "follow_through": {
-     "value": 0.6986193293885602,
-     "detail": "1,771 closed vs 2,535 opened (issues 482/980, pull requests 1,289/1,555; bots and stale-bot closures left out)"
+     "value": 0.6835643564356436,
+     "detail": "1,726 closed vs 2,525 opened (issues 479/989, pull requests 1,247/1,536; bots and stale-bot closures left out)"
     },
     "release_freshness": {
-     "value": 41,
-     "detail": "Latest release v0.8.8: 2026-10-28 (41 days ago)"
+     "value": 48,
+     "detail": "Latest release v0.8.8: 2026-10-28 (48 days ago)"
     },
     "release_cadence": {
-     "value": 14,
-     "detail": "14 releases in the last 12 months"
+     "value": 13,
+     "detail": "13 releases in the last 12 months"
     },
     "release_integrity": {
      "value": 0.5,
@@ -2893,7 +2547,7 @@
     }
    },
    "notes": [],
-   "calls": 29,
+   "calls": 25,
    "category": "local-ai",
    "blurb": "Desktop chat app for local models.",
    "anti_features": [],
@@ -2951,11 +2605,11 @@
         "id": "age",
         "label": "Age",
         "weight": 15,
-        "raw": 3.309666144700484,
-        "norm": 0.6619332289400968,
-        "points": 9.928998434101452,
+        "raw": 3.3297159538748193,
+        "norm": 0.6659431907749639,
+        "points": 9.989147861624458,
         "detail": "First commit 2023-08-17 (3.3 years ago)",
-        "share": 9.928998434101452
+        "share": 9.989147861624458
        },
        {
         "id": "history",
@@ -2973,7 +2627,7 @@
      "maintenance": {
       "id": "maintenance",
       "label": "Maintenance",
-      "score": 89,
+      "score": 88,
       "letter": "A",
       "confidence": 1,
       "parts": [
@@ -2981,50 +2635,50 @@
         "id": "recent_commits",
         "label": "Recent activity",
         "weight": 25,
-        "raw": 686,
+        "raw": 615,
         "norm": 1,
         "points": 25,
-        "detail": "686 human commits in the last 90 days",
+        "detail": "615 human commits in the last 90 days",
         "share": 25
        },
        {
         "id": "longest_gap",
         "label": "Steadiness",
         "weight": 20,
-        "raw": 21,
-        "norm": 0.8833333333333333,
-        "points": 17.666666666666664,
-        "detail": "Longest quiet stretch: about 21 days",
-        "share": 17.666666666666664
+        "raw": 28,
+        "norm": 0.8444444444444444,
+        "points": 16.88888888888889,
+        "detail": "Longest quiet stretch: about 28 days",
+        "share": 16.88888888888889
        },
        {
         "id": "follow_through",
         "label": "Follow-through",
         "weight": 25,
-        "raw": 0.6986193293885602,
-        "norm": 0.6986193293885602,
-        "points": 17.465483234714004,
-        "detail": "1,771 closed vs 2,535 opened (issues 482/980, pull requests 1,289/1,555; bots and stale-bot closures left out)",
-        "share": 17.465483234714004
+        "raw": 0.6835643564356436,
+        "norm": 0.6835643564356436,
+        "points": 17.089108910891092,
+        "detail": "1,726 closed vs 2,525 opened (issues 479/989, pull requests 1,247/1,536; bots and stale-bot closures left out)",
+        "share": 17.089108910891092
        },
        {
         "id": "release_freshness",
         "label": "Release freshness",
         "weight": 10,
-        "raw": 41,
-        "norm": 0.9250935899835693,
-        "points": 9.250935899835692,
-        "detail": "Latest release v0.8.8: 2026-10-28 (41 days ago)",
-        "share": 9.250935899835692
+        "raw": 48,
+        "norm": 0.9128774804808323,
+        "points": 9.128774804808323,
+        "detail": "Latest release v0.8.8: 2026-10-28 (48 days ago)",
+        "share": 9.128774804808323
        },
        {
         "id": "release_cadence",
         "label": "Release cadence",
         "weight": 5,
-        "raw": 14,
+        "raw": 13,
         "norm": 1,
         "points": 5,
-        "detail": "14 releases in the last 12 months",
+        "detail": "13 releases in the last 12 months",
         "share": 5
        },
        {
@@ -3127,7 +2781,7 @@
    "name": "Ollama",
    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
    "homepage": "https://ollama.com",
-   "scored_at": "2026-12-07T22:49:11.328Z",
+   "scored_at": "2026-12-15T06:34:35.186Z",
    "mode": "full",
    "status": {
     "archived": false,
@@ -3143,11 +2797,11 @@
     "source": "GitHub license detection"
    },
    "ai": {
-    "checked": 343,
-    "disclosed": 9,
+    "checked": 375,
+    "disclosed": 22,
     "tools": {
-     "Claude": 8,
-     "Devin": 1
+     "Claude": 20,
+     "Devin": 2
     },
     "window_days": 90,
     "truncated": false,
@@ -3158,9 +2812,9 @@
     "policy": "https://github.com/ollama/ollama/blob/main/CONTRIBUTING.md"
    },
    "context": {
-    "stars": 189507,
-    "forks": 19460,
-    "open_issues": 5007
+    "stars": 190191,
+    "forks": 19620,
+    "open_issues": 5176
    },
    "scorecard": null,
    "signals": {
@@ -3170,35 +2824,35 @@
     },
     "bus_factor": {
      "value": 3,
-     "detail": "3 people wrote half of 1,150 human commits this year"
+     "detail": "3 people wrote half of 1,183 human commits this year"
     },
     "active_contributors": {
      "value": 26,
      "detail": "26+ people committed in the last 12 months"
     },
     "recent_commits": {
-     "value": 290,
-     "detail": "290 human commits in the last 90 days"
+     "value": 312,
+     "detail": "312 human commits in the last 90 days"
     },
     "longest_gap": {
      "value": 0,
      "detail": "Commits every week this year"
     },
     "history": {
-     "value": 6073,
-     "detail": "6,073 commits in total"
+     "value": 6133,
+     "detail": "6,133 commits in total"
     },
     "age": {
-     "value": 3.461334839404771,
+     "value": 3.4813846485791062,
      "detail": "First commit 2023-06-22 (3.5 years ago)"
     },
     "follow_through": {
-     "value": 0.5909496874069664,
-     "detail": "3,970 closed vs 6,718 opened (issues 2,158/2,984, pull requests 1,812/3,734; bots and stale-bot closures left out)"
+     "value": 0.5762292697119581,
+     "detail": "3,961 closed vs 6,874 opened (issues 2,119/2,968, pull requests 1,842/3,906; bots and stale-bot closures left out)"
     },
     "release_freshness": {
-     "value": 4,
-     "detail": "Latest release v0.40.21: 2026-12-04 (4 days ago)"
+     "value": 10,
+     "detail": "Latest release v0.40.22: 2026-12-05 (10 days ago)"
     },
     "release_cadence": {
      "value": 95,
@@ -3230,7 +2884,7 @@
     },
     "code_review": {
      "value": 1,
-     "detail": "29 of the last 29 human changes on main were approved or merged by someone else"
+     "detail": "30 of the last 30 human changes on main were approved or merged by someone else"
     },
     "backing": {
      "value": 0.6,
@@ -3238,7 +2892,7 @@
     }
    },
    "notes": [],
-   "calls": 22,
+   "calls": 20,
    "category": "local-ai",
    "blurb": "Runs open-weight models on your own computer.",
    "anti_features": [],
@@ -3259,7 +2913,7 @@
         "raw": 3,
         "norm": 0.7737056144690831,
         "points": 19.342640361727078,
-        "detail": "3 people wrote half of 1,150 human commits this year",
+        "detail": "3 people wrote half of 1,183 human commits this year",
         "share": 19.342640361727078
        },
        {
@@ -3296,20 +2950,20 @@
         "id": "age",
         "label": "Age",
         "weight": 15,
-        "raw": 3.461334839404771,
-        "norm": 0.6922669678809542,
-        "points": 10.384004518214313,
+        "raw": 3.4813846485791062,
+        "norm": 0.6962769297158212,
+        "points": 10.444153945737318,
         "detail": "First commit 2023-06-22 (3.5 years ago)",
-        "share": 10.384004518214313
+        "share": 10.44415394573732
        },
        {
         "id": "history",
         "label": "Track record",
         "weight": 15,
-        "raw": 6073,
+        "raw": 6133,
         "norm": 1,
         "points": 15,
-        "detail": "6,073 commits in total",
+        "detail": "6,133 commits in total",
         "share": 15
        }
       ],
@@ -3318,7 +2972,7 @@
      "maintenance": {
       "id": "maintenance",
       "label": "Maintenance",
-      "score": 90,
+      "score": 89,
       "letter": "A",
       "confidence": 1,
       "parts": [
@@ -3326,10 +2980,10 @@
         "id": "recent_commits",
         "label": "Recent activity",
         "weight": 25,
-        "raw": 290,
+        "raw": 312,
         "norm": 1,
         "points": 25,
-        "detail": "290 human commits in the last 90 days",
+        "detail": "312 human commits in the last 90 days",
         "share": 25
        },
        {
@@ -3346,21 +3000,21 @@
         "id": "follow_through",
         "label": "Follow-through",
         "weight": 25,
-        "raw": 0.5909496874069664,
-        "norm": 0.5909496874069664,
-        "points": 14.77374218517416,
-        "detail": "3,970 closed vs 6,718 opened (issues 2,158/2,984, pull requests 1,812/3,734; bots and stale-bot closures left out)",
-        "share": 14.77374218517416
+        "raw": 0.5762292697119581,
+        "norm": 0.5762292697119581,
+        "points": 14.405731742798952,
+        "detail": "3,961 closed vs 6,874 opened (issues 2,119/2,968, pull requests 1,842/3,906; bots and stale-bot closures left out)",
+        "share": 14.405731742798952
        },
        {
         "id": "release_freshness",
         "label": "Release freshness",
         "weight": 10,
-        "raw": 4,
-        "norm": 0.9924326442238344,
-        "points": 9.924326442238344,
-        "detail": "Latest release v0.40.21: 2026-12-04 (4 days ago)",
-        "share": 9.924326442238344
+        "raw": 10,
+        "norm": 0.9811888466490065,
+        "points": 9.811888466490066,
+        "detail": "Latest release v0.40.22: 2026-12-05 (10 days ago)",
+        "share": 9.811888466490066
        },
        {
         "id": "release_cadence",
@@ -3419,7 +3073,7 @@
         "raw": 1,
         "norm": 1,
         "points": 7.5,
-        "detail": "29 of the last 29 human changes on main were approved or merged by someone else",
+        "detail": "30 of the last 30 human changes on main were approved or merged by someone else",
         "share": 23.076923076923077
        },
        {
@@ -3472,7 +3126,7 @@
    "name": "OBS Studio",
    "description": "OBS Studio - Free and open source software for live streaming and screen recording",
    "homepage": "https://obsproject.com",
-   "scored_at": "2026-12-07T22:49:11.328Z",
+   "scored_at": "2026-12-15T06:34:35.186Z",
    "mode": "full",
    "status": {
     "archived": false,
@@ -3488,7 +3142,7 @@
     "source": "GitHub license detection"
    },
    "ai": {
-    "checked": 161,
+    "checked": 173,
     "disclosed": 0,
     "tools": {},
     "window_days": 90,
@@ -3497,8 +3151,8 @@
     "policy": "https://github.com/obsproject/obs-studio/blob/master/CONTRIBUTING.md"
    },
    "context": {
-    "stars": 80676,
-    "forks": 11512,
+    "stars": 80964,
+    "forks": 11587,
     "open_issues": 1229
    },
    "scorecard": {
@@ -3513,39 +3167,39 @@
     },
     "bus_factor": {
      "value": 3,
-     "detail": "3 people wrote half of 500 human commits this year"
+     "detail": "3 people wrote half of 510 human commits this year"
     },
     "active_contributors": {
-     "value": 40,
-     "detail": "40+ people committed in the last 12 months"
+     "value": 42,
+     "detail": "42+ people committed in the last 12 months"
     },
     "recent_commits": {
-     "value": 92,
-     "detail": "92 human commits in the last 90 days"
+     "value": 99,
+     "detail": "99 human commits in the last 90 days"
     },
     "longest_gap": {
      "value": 7,
      "detail": "Longest quiet stretch: about 7 days"
     },
     "history": {
-     "value": 15879,
-     "detail": "15,879 commits in total"
+     "value": 15898,
+     "detail": "15,898 commits in total"
     },
     "age": {
-     "value": 13.18505584480442,
+     "value": 13.205105653978757,
      "detail": "First commit 2013-10-01 (13.2 years ago)"
     },
     "follow_through": {
-     "value": 0.8241430700447094,
-     "detail": "1,106 closed vs 1,342 opened (issues 457/616, pull requests 649/726; bots and stale-bot closures left out)"
+     "value": 0.8284862043251305,
+     "detail": "1,111 closed vs 1,341 opened (issues 454/612, pull requests 657/729; bots and stale-bot closures left out)"
     },
     "release_freshness": {
-     "value": 16,
-     "detail": "Latest release 33.0.3: 2026-11-22 (16 days ago)"
+     "value": 23,
+     "detail": "Latest release 33.0.3: 2026-11-22 (23 days ago)"
     },
     "release_cadence": {
-     "value": 11,
-     "detail": "11 releases in the last 12 months"
+     "value": 10,
+     "detail": "10 releases in the last 12 months"
     },
     "release_integrity": {
      "value": 0,
@@ -3572,8 +3226,8 @@
      "detail": "No OpenSSF Best Practices badge found"
     },
     "code_review": {
-     "value": 0.9666666666666667,
-     "detail": "29 of the last 30 human changes on master were approved or merged by someone else"
+     "value": 1,
+     "detail": "30 of the last 30 human changes on master were approved or merged by someone else"
     },
     "backing": {
      "value": 0.6,
@@ -3581,7 +3235,7 @@
     }
    },
    "notes": [],
-   "calls": 20,
+   "calls": 18,
    "category": "art",
    "blurb": "Screen recording and live streaming.",
    "anti_features": [],
@@ -3602,17 +3256,17 @@
         "raw": 3,
         "norm": 0.7737056144690831,
         "points": 19.342640361727078,
-        "detail": "3 people wrote half of 500 human commits this year",
+        "detail": "3 people wrote half of 510 human commits this year",
         "share": 19.342640361727078
        },
        {
         "id": "active_contributors",
         "label": "Active contributors",
         "weight": 15,
-        "raw": 40,
+        "raw": 42,
         "norm": 1,
         "points": 15,
-        "detail": "40+ people committed in the last 12 months",
+        "detail": "42+ people committed in the last 12 months",
         "share": 15
        },
        {
@@ -3639,7 +3293,7 @@
         "id": "age",
         "label": "Age",
         "weight": 15,
-        "raw": 13.18505584480442,
+        "raw": 13.205105653978757,
         "norm": 1,
         "points": 15,
         "detail": "First commit 2013-10-01 (13.2 years ago)",
@@ -3649,10 +3303,10 @@
         "id": "history",
         "label": "Track record",
         "weight": 15,
-        "raw": 15879,
+        "raw": 15898,
         "norm": 1,
         "points": 15,
-        "detail": "15,879 commits in total",
+        "detail": "15,898 commits in total",
         "share": 15
        }
       ],
@@ -3669,10 +3323,10 @@
         "id": "recent_commits",
         "label": "Recent activity",
         "weight": 25,
-        "raw": 92,
+        "raw": 99,
         "norm": 1,
         "points": 25,
-        "detail": "92 human commits in the last 90 days",
+        "detail": "99 human commits in the last 90 days",
         "share": 25
        },
        {
@@ -3689,30 +3343,30 @@
         "id": "follow_through",
         "label": "Follow-through",
         "weight": 25,
-        "raw": 0.8241430700447094,
-        "norm": 0.8241430700447094,
-        "points": 20.603576751117735,
-        "detail": "1,106 closed vs 1,342 opened (issues 457/616, pull requests 649/726; bots and stale-bot closures left out)",
-        "share": 20.603576751117735
+        "raw": 0.8284862043251305,
+        "norm": 0.8284862043251305,
+        "points": 20.712155108128265,
+        "detail": "1,111 closed vs 1,341 opened (issues 454/612, pull requests 657/729; bots and stale-bot closures left out)",
+        "share": 20.712155108128265
        },
        {
         "id": "release_freshness",
         "label": "Release freshness",
         "weight": 10,
-        "raw": 16,
-        "norm": 0.9700724360405784,
-        "points": 9.700724360405783,
-        "detail": "Latest release 33.0.3: 2026-11-22 (16 days ago)",
-        "share": 9.700724360405783
+        "raw": 23,
+        "norm": 0.9572623687862274,
+        "points": 9.572623687862274,
+        "detail": "Latest release 33.0.3: 2026-11-22 (23 days ago)",
+        "share": 9.572623687862274
        },
        {
         "id": "release_cadence",
         "label": "Release cadence",
         "weight": 5,
-        "raw": 11,
+        "raw": 10,
         "norm": 1,
         "points": 5,
-        "detail": "11 releases in the last 12 months",
+        "detail": "10 releases in the last 12 months",
         "share": 5
        },
        {
@@ -3731,7 +3385,7 @@
      "security": {
       "id": "security",
       "label": "Visible security",
-      "score": 45,
+      "score": 46,
       "letter": "D",
       "confidence": 1,
       "parts": [
@@ -3759,11 +3413,11 @@
         "id": "code_review",
         "label": "Code review",
         "weight": 7.5,
-        "raw": 0.9666666666666667,
-        "norm": 0.9666666666666667,
-        "points": 7.25,
-        "detail": "29 of the last 30 human changes on master were approved or merged by someone else",
-        "share": 22.307692307692307
+        "raw": 1,
+        "norm": 1,
+        "points": 7.5,
+        "detail": "30 of the last 30 human changes on master were approved or merged by someone else",
+        "share": 23.076923076923077
        },
        {
         "id": "security_policy",
@@ -3806,16 +3460,16 @@
    }
   },
   {
-   "id": "github.com/signalapp/Signal-Android",
+   "id": "github.com/simplex-chat/simplex-chat",
    "forge": "github",
    "host": "github.com",
-   "owner": "signalapp",
-   "repo": "Signal-Android",
-   "url": "https://github.com/signalapp/Signal-Android",
-   "name": "Signal (Android)",
-   "description": "A private messenger for Android.",
-   "homepage": "https://signal.org",
-   "scored_at": "2026-12-07T22:49:11.328Z",
+   "owner": "simplex-chat",
+   "repo": "simplex-chat",
+   "url": "https://github.com/simplex-chat/simplex-chat",
+   "name": "SimpleX Chat",
+   "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
+   "homepage": "https://simplex.chat",
+   "scored_at": "2026-12-15T06:34:35.186Z",
    "mode": "full",
    "status": {
     "archived": false,
@@ -3831,17 +3485,359 @@
     "source": "GitHub license detection"
    },
    "ai": {
-    "checked": 1000,
+    "checked": 664,
+    "disclosed": 3,
+    "tools": {
+     "Claude": 3
+    },
+    "window_days": 90,
+    "truncated": false,
+    "agent_files": [
+     "CLAUDE.md"
+    ]
+   },
+   "context": {
+    "stars": 19900,
+    "forks": 1309,
+    "open_issues": 1088
+   },
+   "scorecard": null,
+   "signals": {
+    "license": {
+     "value": 1,
+     "detail": "AGPL-3.0: OSI and FSF approved (GitHub license detection)"
+    },
+    "bus_factor": {
+     "value": 2,
+     "detail": "2 people wrote half of 1,305 human commits this year"
+    },
+    "active_contributors": {
+     "value": 68,
+     "detail": "68+ people committed in the last 12 months"
+    },
+    "recent_commits": {
+     "value": 584,
+     "detail": "584 human commits in the last 90 days"
+    },
+    "longest_gap": {
+     "value": 0,
+     "detail": "Commits every week this year"
+    },
+    "history": {
+     "value": 7208,
+     "detail": "7,208 commits in total"
+    },
+    "age": {
+     "value": 6.983885504157477,
+     "detail": "First commit 2019-12-21 (7.0 years ago)"
+    },
+    "follow_through": {
+     "value": 0.903921568627451,
+     "detail": "1,844 closed vs 2,040 opened (issues 496/305, pull requests 1,348/1,735; bots and stale-bot closures left out)"
+    },
+    "release_freshness": {
+     "value": 8,
+     "detail": "Latest release v7.1.7: 2026-12-07 (8 days ago)"
+    },
+    "release_cadence": {
+     "value": 18,
+     "detail": "18 releases in the last 12 months"
+    },
+    "release_integrity": {
+     "value": 0,
+     "detail": "No signatures or checksums attached"
+    },
+    "docs": {
+     "value": 1,
+     "detail": "README ✓ · docs site/folder ✓ · updated this year ✓"
+    },
+    "security_policy": {
+     "value": 1,
+     "detail": "Security policy found in docs/"
+    },
+    "dependency_updates": {
+     "value": 0,
+     "detail": "Has dependencies but no Dependabot or Renovate config found"
+    },
+    "ci": {
+     "value": 1,
+     "detail": "CI found: GitHub Actions"
+    },
+    "best_practices": {
+     "value": 0,
+     "detail": "No OpenSSF Best Practices badge found"
+    },
+    "code_review": {
+     "value": 0.8666666666666667,
+     "detail": "26 of the last 30 human changes on master were approved or merged by someone else · 3 pushed straight to the branch"
+    },
+    "backing": {
+     "value": 0.6,
+     "detail": "Owned by the organization \"simplex-chat\""
+    }
+   },
+   "notes": [],
+   "calls": 23,
+   "category": "communication",
+   "blurb": "Messaging without phone numbers or user IDs.",
+   "anti_features": [],
+   "license_changes": [],
+   "computed": {
+    "grades": {
+     "reliability": {
+      "id": "reliability",
+      "label": "Reliability",
+      "score": 84,
+      "letter": "B",
+      "confidence": 1,
+      "parts": [
+       {
+        "id": "bus_factor",
+        "label": "Bus factor",
+        "weight": 25,
+        "raw": 2,
+        "norm": 0.6131471927654584,
+        "points": 15.32867981913646,
+        "detail": "2 people wrote half of 1,305 human commits this year",
+        "share": 15.32867981913646
+       },
+       {
+        "id": "active_contributors",
+        "label": "Active contributors",
+        "weight": 15,
+        "raw": 68,
+        "norm": 1,
+        "points": 15,
+        "detail": "68+ people committed in the last 12 months",
+        "share": 15
+       },
+       {
+        "id": "backing",
+        "label": "Backing",
+        "weight": 15,
+        "raw": 0.6,
+        "norm": 0.6,
+        "points": 9,
+        "detail": "Owned by the organization \"simplex-chat\"",
+        "share": 9
+       },
+       {
+        "id": "license",
+        "label": "License",
+        "weight": 15,
+        "raw": 1,
+        "norm": 1,
+        "points": 15,
+        "detail": "AGPL-3.0: OSI and FSF approved (GitHub license detection)",
+        "share": 15
+       },
+       {
+        "id": "age",
+        "label": "Age",
+        "weight": 15,
+        "raw": 6.983885504157477,
+        "norm": 1,
+        "points": 15,
+        "detail": "First commit 2019-12-21 (7.0 years ago)",
+        "share": 15
+       },
+       {
+        "id": "history",
+        "label": "Track record",
+        "weight": 15,
+        "raw": 7208,
+        "norm": 1,
+        "points": 15,
+        "detail": "7,208 commits in total",
+        "share": 15
+       }
+      ],
+      "notes": []
+     },
+     "maintenance": {
+      "id": "maintenance",
+      "label": "Maintenance",
+      "score": 97,
+      "letter": "A",
+      "confidence": 1,
+      "parts": [
+       {
+        "id": "recent_commits",
+        "label": "Recent activity",
+        "weight": 25,
+        "raw": 584,
+        "norm": 1,
+        "points": 25,
+        "detail": "584 human commits in the last 90 days",
+        "share": 25
+       },
+       {
+        "id": "longest_gap",
+        "label": "Steadiness",
+        "weight": 20,
+        "raw": 0,
+        "norm": 1,
+        "points": 20,
+        "detail": "Commits every week this year",
+        "share": 20
+       },
+       {
+        "id": "follow_through",
+        "label": "Follow-through",
+        "weight": 25,
+        "raw": 0.903921568627451,
+        "norm": 0.903921568627451,
+        "points": 22.598039215686274,
+        "detail": "1,844 closed vs 2,040 opened (issues 496/305, pull requests 1,348/1,735; bots and stale-bot closures left out)",
+        "share": 22.598039215686278
+       },
+       {
+        "id": "release_freshness",
+        "label": "Release freshness",
+        "weight": 10,
+        "raw": 8,
+        "norm": 0.9849225533211118,
+        "points": 9.849225533211118,
+        "detail": "Latest release v7.1.7: 2026-12-07 (8 days ago)",
+        "share": 9.849225533211118
+       },
+       {
+        "id": "release_cadence",
+        "label": "Release cadence",
+        "weight": 5,
+        "raw": 18,
+        "norm": 1,
+        "points": 5,
+        "detail": "18 releases in the last 12 months",
+        "share": 5
+       },
+       {
+        "id": "docs",
+        "label": "Documentation",
+        "weight": 15,
+        "raw": 1,
+        "norm": 1,
+        "points": 15,
+        "detail": "README ✓ · docs site/folder ✓ · updated this year ✓",
+        "share": 15
+       }
+      ],
+      "notes": []
+     },
+     "security": {
+      "id": "security",
+      "label": "Visible security",
+      "score": 43,
+      "letter": "D",
+      "confidence": 1,
+      "parts": [
+       {
+        "id": "release_integrity",
+        "label": "Release integrity",
+        "weight": 7.5,
+        "raw": 0,
+        "norm": 0,
+        "points": 0,
+        "detail": "No signatures or checksums attached",
+        "share": 0
+       },
+       {
+        "id": "dependency_updates",
+        "label": "Dependency updates",
+        "weight": 7.5,
+        "raw": 0,
+        "norm": 0,
+        "points": 0,
+        "detail": "Has dependencies but no Dependabot or Renovate config found",
+        "share": 0
+       },
+       {
+        "id": "code_review",
+        "label": "Code review",
+        "weight": 7.5,
+        "raw": 0.8666666666666667,
+        "norm": 0.8666666666666667,
+        "points": 6.5,
+        "detail": "26 of the last 30 human changes on master were approved or merged by someone else · 3 pushed straight to the branch",
+        "share": 20
+       },
+       {
+        "id": "security_policy",
+        "label": "Security policy",
+        "weight": 5,
+        "raw": 1,
+        "norm": 1,
+        "points": 5,
+        "detail": "Security policy found in docs/",
+        "share": 15.384615384615385
+       },
+       {
+        "id": "ci",
+        "label": "Automated tests",
+        "weight": 2.5,
+        "raw": 1,
+        "norm": 1,
+        "points": 2.5,
+        "detail": "CI found: GitHub Actions",
+        "share": 7.6923076923076925
+       },
+       {
+        "id": "best_practices",
+        "label": "Best-practices badge",
+        "weight": 2.5,
+        "raw": 0,
+        "norm": 0,
+        "points": 0,
+        "detail": "No OpenSSF Best Practices badge found",
+        "share": 0
+       }
+      ],
+      "notes": []
+     }
+    },
+    "fidelity": {
+     "score": 75,
+     "letter": "B"
+    }
+   }
+  },
+  {
+   "id": "github.com/signalapp/Signal-Android",
+   "forge": "github",
+   "host": "github.com",
+   "owner": "signalapp",
+   "repo": "Signal-Android",
+   "url": "https://github.com/signalapp/Signal-Android",
+   "name": "Signal (Android)",
+   "description": "A private messenger for Android.",
+   "homepage": "https://signal.org",
+   "scored_at": "2026-12-15T06:34:35.186Z",
+   "mode": "full",
+   "status": {
+    "archived": false,
+    "fork": false,
+    "mirror": null,
+    "moved_to": null,
+    "deprecated": false
+   },
+   "license": {
+    "spdx": "AGPL-3.0",
+    "kind": "open",
+    "label": "AGPL-3.0: OSI and FSF approved",
+    "source": "GitHub license detection"
+   },
+   "ai": {
+    "checked": 934,
     "disclosed": 0,
     "tools": {},
     "window_days": 90,
-    "truncated": true,
+    "truncated": false,
     "agent_files": []
    },
    "context": {
-    "stars": 29755,
-    "forks": 6974,
-    "open_issues": 492
+    "stars": 29799,
+    "forks": 6978,
+    "open_issues": 490
    },
    "scorecard": {
     "score": 5,
@@ -3855,35 +3851,35 @@
     },
     "bus_factor": {
      "value": 2,
-     "detail": "2 people wrote half of 3,423 human commits this year"
+     "detail": "2 people wrote half of 3,427 human commits this year"
     },
     "active_contributors": {
-     "value": 38,
-     "detail": "38+ people committed in the last 12 months"
+     "value": 41,
+     "detail": "41+ people committed in the last 12 months"
     },
     "recent_commits": {
-     "value": 863,
-     "detail": "863 human commits in the last 90 days"
+     "value": 846,
+     "detail": "846 human commits in the last 90 days"
     },
     "longest_gap": {
      "value": 7,
      "detail": "Longest quiet stretch: about 7 days"
     },
     "history": {
-     "value": 21590,
-     "detail": "21,590 commits in total"
+     "value": 21651,
+     "detail": "21,651 commits in total"
     },
     "age": {
-     "value": 14.965602812888179,
+     "value": 14.985652622062513,
      "detail": "First commit 2011-12-20 (15.0 years ago)"
     },
     "follow_through": {
-     "value": 0.8674521354933726,
-     "detail": "589 closed vs 679 opened (issues 439/507, pull requests 150/172; bots and stale-bot closures left out)"
+     "value": 0.8822674418604651,
+     "detail": "607 closed vs 688 opened (issues 449/511, pull requests 158/177; bots and stale-bot closures left out)"
     },
     "release_freshness": {
-     "value": 13,
-     "detail": "Latest release v8.37.3: 2026-11-24 (13 days ago)"
+     "value": 5,
+     "detail": "Latest release v8.38.4: 2026-12-10 (5 days ago)"
     },
     "release_cadence": {
      "value": 27,
@@ -3923,7 +3919,7 @@
     }
    },
    "notes": [],
-   "calls": 29,
+   "calls": 27,
    "category": "communication",
    "blurb": "End-to-end encrypted messaging.",
    "anti_features": [],
@@ -3944,17 +3940,17 @@
         "raw": 2,
         "norm": 0.6131471927654584,
         "points": 15.32867981913646,
-        "detail": "2 people wrote half of 3,423 human commits this year",
+        "detail": "2 people wrote half of 3,427 human commits this year",
         "share": 15.32867981913646
        },
        {
         "id": "active_contributors",
         "label": "Active contributors",
         "weight": 15,
-        "raw": 38,
+        "raw": 41,
         "norm": 1,
         "points": 15,
-        "detail": "38+ people committed in the last 12 months",
+        "detail": "41+ people committed in the last 12 months",
         "share": 15
        },
        {
@@ -3981,7 +3977,7 @@
         "id": "age",
         "label": "Age",
         "weight": 15,
-        "raw": 14.965602812888179,
+        "raw": 14.985652622062513,
         "norm": 1,
         "points": 15,
         "detail": "First commit 2011-12-20 (15.0 years ago)",
@@ -3991,10 +3987,10 @@
         "id": "history",
         "label": "Track record",
         "weight": 15,
-        "raw": 21590,
+        "raw": 21651,
         "norm": 1,
         "points": 15,
-        "detail": "21,590 commits in total",
+        "detail": "21,651 commits in total",
         "share": 15
        }
       ],
@@ -4011,10 +4007,10 @@
         "id": "recent_commits",
         "label": "Recent activity",
         "weight": 25,
-        "raw": 863,
+        "raw": 846,
         "norm": 1,
         "points": 25,
-        "detail": "863 human commits in the last 90 days",
+        "detail": "846 human commits in the last 90 days",
         "share": 25
        },
        {
@@ -4031,21 +4027,21 @@
         "id": "follow_through",
         "label": "Follow-through",
         "weight": 25,
-        "raw": 0.8674521354933726,
-        "norm": 0.8674521354933726,
-        "points": 21.686303387334316,
-        "detail": "589 closed vs 679 opened (issues 439/507, pull requests 150/172; bots and stale-bot closures left out)",
-        "share": 21.686303387334316
+        "raw": 0.8822674418604651,
+        "norm": 0.8822674418604651,
+        "points": 22.05668604651163,
+        "detail": "607 closed vs 688 opened (issues 449/511, pull requests 158/177; bots and stale-bot closures left out)",
+        "share": 22.056686046511633
        },
        {
         "id": "release_freshness",
         "label": "Release freshness",
         "weight": 10,
-        "raw": 13,
-        "norm": 0.9756148085615793,
-        "points": 9.756148085615793,
-        "detail": "Latest release v8.37.3: 2026-11-24 (13 days ago)",
-        "share": 9.756148085615793
+        "raw": 5,
+        "norm": 0.9905497699000321,
+        "points": 9.905497699000321,
+        "detail": "Latest release v8.38.4: 2026-12-10 (5 days ago)",
+        "share": 9.905497699000321
        },
        {
         "id": "release_cadence",
@@ -4157,7 +4153,7 @@
    "name": "PocketPal AI",
    "description": "An app that brings language models directly to your phone.",
    "homepage": "",
-   "scored_at": "2026-12-07T22:49:11.328Z",
+   "scored_at": "2026-12-15T06:34:35.186Z",
    "mode": "full",
    "status": {
     "archived": false,
@@ -4173,7 +4169,7 @@
     "source": "GitHub license detection"
    },
    "ai": {
-    "checked": 422,
+    "checked": 424,
     "disclosed": 0,
     "tools": {},
     "window_days": 90,
@@ -4183,9 +4179,9 @@
     ]
    },
    "context": {
-    "stars": 10147,
-    "forks": 1258,
-    "open_issues": 143
+    "stars": 10413,
+    "forks": 1304,
+    "open_issues": 151
    },
    "scorecard": null,
    "signals": {
@@ -4195,39 +4191,39 @@
     },
     "bus_factor": {
      "value": 1,
-     "detail": "1 person wrote half of 751 human commits this year"
+     "detail": "1 person wrote half of 767 human commits this year"
     },
     "active_contributors": {
      "value": 29,
      "detail": "29 people committed in the last 12 months"
     },
     "recent_commits": {
-     "value": 296,
-     "detail": "296 human commits in the last 90 days"
+     "value": 311,
+     "detail": "311 human commits in the last 90 days"
     },
     "longest_gap": {
      "value": 7,
      "detail": "Longest quiet stretch: about 7 days"
     },
     "history": {
-     "value": 1169,
-     "detail": "1,169 commits in total"
+     "value": 1193,
+     "detail": "1,193 commits in total"
     },
     "age": {
-     "value": 2.2850311914721018,
+     "value": 2.305081000646437,
      "detail": "First commit 2024-08-25 (2.3 years ago)"
     },
     "follow_through": {
-     "value": 0.9595278246205734,
-     "detail": "569 closed vs 593 opened (issues 253/252, pull requests 316/341; bots and stale-bot closures left out)"
+     "value": 0.9505766062602965,
+     "detail": "577 closed vs 607 opened (issues 253/253, pull requests 324/354; bots and stale-bot closures left out)"
     },
     "release_freshness": {
-     "value": 6,
-     "detail": "Latest release v1.25.1: 2026-12-02 (6 days ago)"
+     "value": 13,
+     "detail": "Latest release v1.25.1: 2026-12-02 (13 days ago)"
     },
     "release_cadence": {
-     "value": 41,
-     "detail": "41 releases in the last 12 months"
+     "value": 40,
+     "detail": "40 releases in the last 12 months"
     },
     "release_integrity": {
      "value": 0,
@@ -4254,8 +4250,8 @@
      "detail": "No OpenSSF Best Practices badge found"
     },
     "code_review": {
-     "value": 0.9130434782608695,
-     "detail": "21 of the last 23 human changes on main were approved or merged by someone else · 2 pushed straight to the branch"
+     "value": 0.9,
+     "detail": "18 of the last 20 human changes on main were approved or merged by someone else · 2 pushed straight to the branch"
     },
     "backing": {
      "value": 0.3,
@@ -4263,7 +4259,7 @@
     }
    },
    "notes": [],
-   "calls": 25,
+   "calls": 23,
    "category": "local-ai",
    "blurb": "Runs small models on your phone.",
    "anti_features": [],
@@ -4284,7 +4280,7 @@
         "raw": 1,
         "norm": 0.3868528072345416,
         "points": 9.671320180863539,
-        "detail": "1 person wrote half of 751 human commits this year",
+        "detail": "1 person wrote half of 767 human commits this year",
         "share": 9.671320180863539
        },
        {
@@ -4321,21 +4317,21 @@
         "id": "age",
         "label": "Age",
         "weight": 15,
-        "raw": 2.2850311914721018,
-        "norm": 0.45700623829442033,
-        "points": 6.855093574416305,
+        "raw": 2.305081000646437,
+        "norm": 0.4610162001292874,
+        "points": 6.915243001939311,
         "detail": "First commit 2024-08-25 (2.3 years ago)",
-        "share": 6.855093574416305
+        "share": 6.915243001939311
        },
        {
         "id": "history",
         "label": "Track record",
         "weight": 15,
-        "raw": 1169,
-        "norm": 0.9294020651491646,
-        "points": 13.94103097723747,
-        "detail": "1,169 commits in total",
-        "share": 13.94103097723747
+        "raw": 1193,
+        "norm": 0.9320733178032128,
+        "points": 13.981099767048192,
+        "detail": "1,193 commits in total",
+        "share": 13.981099767048192
        }
       ],
       "notes": []
@@ -4351,10 +4347,10 @@
         "id": "recent_commits",
         "label": "Recent activity",
         "weight": 25,
-        "raw": 296,
+        "raw": 311,
         "norm": 1,
         "points": 25,
-        "detail": "296 human commits in the last 90 days",
+        "detail": "311 human commits in the last 90 days",
         "share": 25
        },
        {
@@ -4371,30 +4367,30 @@
         "id": "follow_through",
         "label": "Follow-through",
         "weight": 25,
-        "raw": 0.9595278246205734,
-        "norm": 0.9595278246205734,
-        "points": 23.988195615514336,
-        "detail": "569 closed vs 593 opened (issues 253/252, pull requests 316/341; bots and stale-bot closures left out)",
-        "share": 23.988195615514336
+        "raw": 0.9505766062602965,
+        "norm": 0.9505766062602965,
+        "points": 23.76441515650741,
+        "detail": "577 closed vs 607 opened (issues 253/253, pull requests 324/354; bots and stale-bot closures left out)",
+        "share": 23.76441515650741
        },
        {
         "id": "release_freshness",
         "label": "Release freshness",
         "weight": 10,
-        "raw": 6,
-        "norm": 0.988670467824422,
-        "points": 9.88670467824422,
-        "detail": "Latest release v1.25.1: 2026-12-02 (6 days ago)",
-        "share": 9.88670467824422
+        "raw": 13,
+        "norm": 0.9756148085615793,
+        "points": 9.756148085615793,
+        "detail": "Latest release v1.25.1: 2026-12-02 (13 days ago)",
+        "share": 9.756148085615793
        },
        {
         "id": "release_cadence",
         "label": "Release cadence",
         "weight": 5,
-        "raw": 41,
+        "raw": 40,
         "norm": 1,
         "points": 5,
-        "detail": "41 releases in the last 12 months",
+        "detail": "40 releases in the last 12 months",
         "share": 5
        },
        {
@@ -4413,7 +4409,7 @@
      "security": {
       "id": "security",
       "label": "Visible security",
-      "score": 29,
+      "score": 28,
       "letter": "F",
       "confidence": 1,
       "parts": [
@@ -4441,11 +4437,11 @@
         "id": "code_review",
         "label": "Code review",
         "weight": 7.5,
-        "raw": 0.9130434782608695,
-        "norm": 0.9130434782608695,
-        "points": 6.8478260869565215,
-        "detail": "21 of the last 23 human changes on main were approved or merged by someone else · 2 pushed straight to the branch",
-        "share": 21.070234113712374
+        "raw": 0.9,
+        "norm": 0.9,
+        "points": 6.75,
+        "detail": "18 of the last 20 human changes on main were approved or merged by someone else · 2 pushed straight to the branch",
+        "share": 20.76923076923077
        },
        {
         "id": "security_policy",
@@ -4497,7 +4493,7 @@
    "name": "Pika ORM",
    "description": "Pika ORM for Java",
    "homepage": "",
-   "scored_at": "2026-12-07T22:49:11.328Z",
+   "scored_at": "2026-12-15T06:34:35.186Z",
    "mode": "full",
    "status": {
     "archived": false,
@@ -4535,7 +4531,7 @@
     },
     "bus_factor": {
      "value": 1,
-     "detail": "1 person wrote half of 79 human commits this year"
+     "detail": "1 person wrote half of 75 human commits this year"
     },
     "active_contributors": {
      "value": 2,
@@ -4554,7 +4550,7 @@
      "detail": "276 commits in total"
     },
     "age": {
-     "value": 1.5118640304712652,
+     "value": 1.5319138396456005,
      "detail": "First commit 2025-06-03 (1.5 years ago)"
     },
     "follow_through": {
@@ -4562,8 +4558,8 @@
      "detail": "No issues or pull requests opened in the last year"
     },
     "release_freshness": {
-     "value": 50,
-     "detail": "Latest tag v0.1.4: 2026-10-18 (50 days ago)"
+     "value": 57,
+     "detail": "Latest tag v0.1.4: 2026-10-18 (57 days ago)"
     },
     "release_cadence": {
      "value": 4,
@@ -4603,7 +4599,7 @@
     }
    },
    "notes": [],
-   "calls": 24,
+   "calls": 23,
    "category": "coding",
    "blurb": "A young Java ORM, our \"middle of the road\" example.",
    "anti_features": [],
@@ -4624,7 +4620,7 @@
         "raw": 1,
         "norm": 0.3868528072345416,
         "points": 9.671320180863539,
-        "detail": "1 person wrote half of 79 human commits this year",
+        "detail": "1 person wrote half of 75 human commits this year",
         "share": 9.671320180863539
        },
        {
@@ -4661,11 +4657,11 @@
         "id": "age",
         "label": "Age",
         "weight": 15,
-        "raw": 1.5118640304712652,
-        "norm": 0.30237280609425304,
-        "points": 4.535592091413796,
+        "raw": 1.5319138396456005,
+        "norm": 0.3063827679291201,
+        "points": 4.595741518936801,
         "detail": "First commit 2025-06-03 (1.5 years ago)",
-        "share": 4.535592091413796
+        "share": 4.595741518936801
        },
        {
         "id": "history",
@@ -4718,11 +4714,11 @@
         "id": "release_freshness",
         "label": "Release freshness",
         "weight": 10,
-        "raw": 50,
-        "norm": 0.9094168868248205,
-        "points": 9.094168868248204,
-        "detail": "Latest tag v0.1.4: 2026-10-18 (50 days ago)",
-        "share": 12.125558490997605
+        "raw": 57,
+        "norm": 0.897407792400885,
+        "points": 8.97407792400885,
+        "detail": "Latest tag v0.1.4: 2026-10-18 (57 days ago)",
+        "share": 11.965437232011798
        },
        {
         "id": "release_cadence",
